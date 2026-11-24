@@ -165,6 +165,27 @@ figure.fig figcaption{font-size:12.5px;color:var(--gray-500);padding:8px 14px;bo
 .next-links.prev-next .btn{flex:1 1 260px;line-height:1.65;white-space:normal;text-align:left}
 @media (max-width:640px){.next-links.prev-next .btn{flex-basis:100%}}
 
+/* ---------- marker / tables / books ---------- */
+.article .marker{background:linear-gradient(transparent 62%, rgba(201,144,46,.38) 62%);padding:0 1px}
+.article table{width:100%;border-collapse:collapse;margin:6px 0 22px;font-size:14.5px;line-height:1.75;background:var(--card)}
+.article th,.article td{border:1px solid var(--gray-300);padding:10px 14px;text-align:left;vertical-align:top;font-weight:400}
+.article thead th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700;font-size:15px}
+.article tbody th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700}
+.point table{margin:2px 0 4px}
+.point thead th{background:var(--gray-200)}
+.books{margin:46px 0 8px}
+.books .book-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+@media (max-width:640px){.books .book-list{grid-template-columns:1fr}}
+.book-card{border:1.5px solid var(--line);border-radius:4px;background:var(--card);padding:18px;display:flex;gap:16px}
+.book-card img{width:96px;height:auto;flex:none;align-self:flex-start;border:1px solid var(--gray-200)}
+.book-card .b-body{min-width:0;flex:1}
+.book-card h3{font-size:15.5px;font-weight:700;margin:0 0 6px;line-height:1.6}
+.book-card p{font-size:13px;color:var(--gray-700);margin:0 0 5px;line-height:1.7}
+.book-card .b-stance{color:var(--accent-deep);font-weight:700}
+.book-card .b-price{font-size:15.5px;font-weight:700;color:var(--ink);margin:2px 0 4px}
+.book-card .btn{margin-top:8px;min-height:40px;padding:8px 16px;font-size:13.5px}
+.books .aff-note{font-size:12px;color:var(--gray-500);margin:14px 0 0;text-align:right}
+
 /* ---------- plain pages ---------- */
 .plain{padding:44px 0 10px}
 .plain h1{font-size:clamp(25px,5vw,32px);font-weight:800;margin:0 0 8px;line-height:1.5}
@@ -223,10 +244,11 @@ footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
 
       <h2>添加物は原則「物質名」で表示される</h2>
       <p>食品表示基準では、添加物は原則として「物質名」で表示することになっています。例外は2つあり、用途名の併記が必要なもの（8種）と、一括名で表示できるもの（14種）が定められています。</p>
-      <p>また、加工助剤、キャリーオーバー（原材料に含まれて持ち込まれるもの）、栄養強化の目的で使用されたものは、表示が省略できます。つまり、「原材料表示に添加物の名前がない」ことと「製造工程で一切使われていない」ことは、制度上イコールではありません。表示から読み取れる範囲には、決まりの上での限りがある、ということです。</p>
+      <p>また、加工助剤、キャリーオーバー（原材料に含まれて持ち込まれるもの）、栄養強化の目的で使用されたものは、表示が省略できます。</p>
+      <p>つまり、<span class="marker">「原材料表示に添加物の名前がない」ことと「製造工程で一切使われていない」ことは、制度上イコールではありません</span>。表示から読み取れる範囲には、決まりの上での限りがある、ということです。</p>
 
       <h2>「調味料（アミノ酸等）」とは何か</h2>
-      <p>原材料表示でよく見かける「調味料（アミノ酸等）」は、一括名「調味料」の決められた表記です。この表記からは、個別の物質名や、それぞれの量までは分かりません。「書いていない」のではなく、「一括名で書く決まりになっている」と読むのが、表示の決まりに沿った読み方です。</p>
+      <p>原材料表示でよく見かける「調味料（アミノ酸等）」は、一括名「調味料」の決められた表記です。この表記からは、個別の物質名や、それぞれの量までは分かりません。「書いていない」のではなく、<span class="marker">「一括名で書く決まりになっている」と読むのが、表示の決まりに沿った読み方です</span>。</p>
 
       <div class="point">
         <p class="pt">「／」の前後で読み分ける</p>
@@ -253,18 +275,21 @@ footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
 
       <h2>「本醸造」は醤油だけの公式用語</h2>
       <p>「本醸造」という言葉は、醤油だけの公式用語です。有機JASの言葉ではなく、醤油のJAS規格と、しょうゆの公正競争規約で、本醸造・混合醸造・混合方式という作り方の区分が定義されています。</p>
-      <p>一方、味噌に「本醸造」の公式定義はありません。味噌で条件が定められている言葉は「天然醸造」です。似た響きの言葉ですが、指しているものが違うので、混同しないようにしたいところです。</p>
+      <p>一方、<span class="marker">味噌に「本醸造」の公式定義はありません</span>。味噌で条件が定められている言葉は「天然醸造」です。似た響きの言葉ですが、指しているものが違うので、混同しないようにしたいところです。</p>
 
       <h2>表示から選ぶための実践</h2>
       <p>表示の決まりを踏まえると、調味料選びでは次の読み方ができます。</p>
-      <ul>
-        <li>原材料表示の「／」以降が添加物欄なので、まず区切りを確認する</li>
-        <li>原材料の種類数を見る。シンプルな構成かどうかは、原材料の顔ぶれから読み取れる</li>
-        <li>原材料は多い順に書かれる決まりなので、並び順から主な材料の割合の目安がつかめる</li>
-        <li>「調味料（アミノ酸等）」のような一括名は、個別の物質名までは表示から分からないことを前提に読む</li>
-        <li>醤油の「本醸造」と味噌の「天然醸造」は別の言葉として読み分ける</li>
-      </ul>
-      <p>「無添加」という一語に頼るのではなく、原材料表示そのものを読む。この読み方は、調味料以外の食品にもそのまま使えます。</p>
+      <table>
+        <thead><tr><th scope="col">調味料選びでの表示の読み方</th></tr></thead>
+        <tbody>
+          <tr><td>原材料表示の「／」以降が添加物欄なので、まず区切りを確認する</td></tr>
+          <tr><td>原材料の種類数を見る。シンプルな構成かどうかは、原材料の顔ぶれから読み取れる</td></tr>
+          <tr><td>原材料は多い順に書かれる決まりなので、並び順から主な材料の割合の目安がつかめる</td></tr>
+          <tr><td>「調味料（アミノ酸等）」のような一括名は、個別の物質名までは表示から分からないことを前提に読む</td></tr>
+          <tr><td>醤油の「本醸造」と味噌の「天然醸造」は別の言葉として読み分ける</td></tr>
+        </tbody>
+      </table>
+      <p><span class="marker">「無添加」という一語に頼るのではなく、原材料表示そのものを読む</span>。この読み方は、調味料以外の食品にもそのまま使えます。</p>
 
       <div class="summary">
         <h2>分かったこと</h2>
@@ -287,6 +312,34 @@ footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
       </div>
 
       <div class="fleuron" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+
+      <div class="books">
+        <h2>もっと詳しく知りたい方へ</h2>
+        <p>調味料と発酵のテーマを、もっと深く知りたい方へ。立場の違う本を並べています。読んだうえで、ご自身で判断してみてください。</p>
+        <div class="book-list">
+          <div class="book-card">
+            <img src="/assets/img-97607c834397.jpg" alt="『発酵文化人類学―微生物から見た社会のカタチ』小倉ヒラクの表紙" width="846" height="1200" loading="lazy" />
+            <div class="b-body">
+              <h3>発酵文化人類学―微生物から見た社会のカタチ</h3>
+              <p>小倉ヒラク／KADOKAWA（角川文庫）</p>
+              <p class="b-stance">立場：発酵・醸造の文化をたどる</p>
+              <p class="b-price">990円（税込）</p>
+              <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16332275%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16332275%2F" target="_blank" rel="noopener sponsored">楽天ブックスで見る</a>
+            </div>
+          </div>
+          <div class="book-card">
+            <img src="/assets/img-cf432189ec3a.jpg" alt="『「おいしさ」の科学―素材の秘密・味わいを生み出す技術』佐藤成美の表紙" width="500" height="785" loading="lazy" />
+            <div class="b-body">
+              <h3>「おいしさ」の科学―素材の秘密・味わいを生み出す技術</h3>
+              <p>佐藤成美／講談社（ブルーバックス）</p>
+              <p class="b-stance">立場：うま味など味覚の仕組みを科学で解説</p>
+              <p class="b-price">1,100円（税込）</p>
+              <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F15365627%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F15365627%2F" target="_blank" rel="noopener sponsored">楽天ブックスで見る</a>
+            </div>
+          </div>
+        </div>
+        <p class="aff-note">※書籍のリンクはアフィリエイトリンクを含みます。価格は2026年11月24日に楽天ブックスで確認したものです。</p>
+      </div>
 
       <nav class="next-links prev-next" aria-label="前後の記事">
         <a class="btn ghost" href="/jas/" data-nav="jas">← 前の記事：有機JASマークがないとオーガニックじゃないの？</a>
