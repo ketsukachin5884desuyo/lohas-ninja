@@ -165,6 +165,27 @@ figure.fig figcaption{font-size:12.5px;color:var(--gray-500);padding:8px 14px;bo
 .next-links.prev-next .btn{flex:1 1 260px;line-height:1.65;white-space:normal;text-align:left}
 @media (max-width:640px){.next-links.prev-next .btn{flex-basis:100%}}
 
+/* ---------- marker / tables / books ---------- */
+.article .marker{background:linear-gradient(transparent 62%, rgba(201,144,46,.38) 62%);padding:0 1px}
+.article table{width:100%;border-collapse:collapse;margin:6px 0 22px;font-size:14.5px;line-height:1.75;background:var(--card)}
+.article th,.article td{border:1px solid var(--gray-300);padding:10px 14px;text-align:left;vertical-align:top;font-weight:400}
+.article thead th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700;font-size:15px}
+.article tbody th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700}
+.point table{margin:2px 0 4px}
+.point thead th{background:var(--gray-200)}
+.books{margin:46px 0 8px}
+.books .book-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+@media (max-width:640px){.books .book-list{grid-template-columns:1fr}}
+.book-card{border:1.5px solid var(--line);border-radius:4px;background:var(--card);padding:18px;display:flex;gap:16px}
+.book-card img{width:96px;height:auto;flex:none;align-self:flex-start;border:1px solid var(--gray-200)}
+.book-card .b-body{min-width:0;flex:1}
+.book-card h3{font-size:15.5px;font-weight:700;margin:0 0 6px;line-height:1.6}
+.book-card p{font-size:13px;color:var(--gray-700);margin:0 0 5px;line-height:1.7}
+.book-card .b-stance{color:var(--accent-deep);font-weight:700}
+.book-card .b-price{font-size:15.5px;font-weight:700;color:var(--ink);margin:2px 0 4px}
+.book-card .btn{margin-top:8px;min-height:40px;padding:8px 16px;font-size:13.5px}
+.books .aff-note{font-size:12px;color:var(--gray-500);margin:14px 0 0;text-align:right}
+
 /* ---------- plain pages ---------- */
 .plain{padding:44px 0 10px}
 .plain h1{font-size:clamp(25px,5vw,32px);font-weight:800;margin:0 0 8px;line-height:1.5}
@@ -222,19 +243,23 @@ footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
       </figure>
 
       <h2>2012年の系統的レビュー：栄養価に強い証拠は見つからず</h2>
-      <p>スタンフォード大学の研究グループによる系統的レビュー（Annals of Internal Medicine, 2012年）では、既存の研究を広く集めて比較した結果、有機食品が有意に栄養価が高いという強い証拠は見つかりませんでした。また、健康への影響を直接調べたヒト研究は3件のみで、いずれも有意差はなかったと報告されています。</p>
+      <p>スタンフォード大学の研究グループによる系統的レビュー（Annals of Internal Medicine, 2012年）では、既存の研究を広く集めて比較した結果、<span class="marker">有機食品が有意に栄養価が高いという強い証拠は見つかりませんでした</span>。また、健康への影響を直接調べたヒト研究は3件のみで、いずれも有意差はなかったと報告されています。</p>
       <p>「証拠が見つからなかった」は「差がないと証明された」とは別の表現です。このレビューが示したのは、当時までの研究の蓄積では、栄養価の明確な上乗せを確認できなかった、という到達点です。</p>
 
       <h2>2014年のメタ分析：作物では成分に差という結果</h2>
       <p>一方、Barańskiらによるメタ分析（British Journal of Nutrition, 2014年）は、作物のみを対象とした研究で、ポリフェノール類などの成分は有機作物で高いという結果を示しました。</p>
-      <p>2012年のレビューと2014年の分析は、対象範囲が違います。前者は食品全体と健康影響まで含めた広い問い、後者は作物に含まれる成分という狭い問いです。対象が違うため、この2つは単純には対立しません。「栄養成分の含有量に差がある部分がある」ことと「食べた人の健康に差が出る」ことは、別の問いとして分けて読む必要があります。</p>
+      <p>2012年のレビューと2014年の分析は、対象範囲が違います。前者は食品全体と健康影響まで含めた広い問い、後者は作物に含まれる成分という狭い問いです。対象が違うため、この2つは単純には対立しません。</p>
+      <p>「栄養成分の含有量に差がある部分がある」ことと「食べた人の健康に差が出る」ことは、<span class="marker">別の問いとして分けて読む必要があります</span>。</p>
 
       <div class="point">
         <p class="pt">2つの研究の対象範囲</p>
-        <ul>
-          <li>2012年 系統的レビュー：有機食品全般の栄養価と、健康への影響（ヒト研究）</li>
-          <li>2014年 メタ分析：作物のみ。有機作物と慣行作物の成分の比較</li>
-        </ul>
+        <table>
+          <thead><tr><th scope="col">研究</th><th scope="col">対象範囲</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2012年 系統的レビュー</th><td>有機食品全般の栄養価と、健康への影響（ヒト研究）</td></tr>
+            <tr><th scope="row">2014年 メタ分析</th><td>作物のみ。有機作物と慣行作物の成分の比較</td></tr>
+          </tbody>
+        </table>
       </div>
 
       <figure class="fig">
@@ -255,15 +280,15 @@ footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
       </figure>
 
       <h2>残留農薬についてのデータ</h2>
-      <p>残留農薬については、有機食品のほうが検出率が低い一方で、基準値超過の差は小さい、というのがレビューで示された傾向です。</p>
+      <p>残留農薬については、<span class="marker">有機食品のほうが検出率が低い一方で、基準値超過の差は小さい</span>、というのがレビューで示された傾向です。</p>
       <p>日本の集計では、令和6年度に約297万件の検査が行われ、農薬が検出されたのは0.34%、基準値を超過したのは0.008%でした（2026年11月時点の当サイト調べ。有機・慣行を分けた集計ではありません）。これは食品全体の集計であり、有機食品だけを取り出した数字ではない点に注意が必要です。</p>
 
       <h2>観察研究の結果は食い違っている</h2>
       <p>有機食品をよく食べる人とそうでない人を追跡する観察研究では、結果が食い違っています。フランスのNutriNet-Santé研究（2018年）は、有機食品の摂取頻度とがんの発生に関連を報告しました。一方、英国のMillion Women Study（2014年）は、全がんの発生の低下は見られなかったと報告しています。</p>
-      <p>観察研究は、食生活以外の生活習慣の違いなどの影響を完全には取り除けません。結果が食い違っている現状では、因果関係は断定できない、と書くのが資料に沿った表現です。</p>
+      <p>観察研究は、食生活以外の生活習慣の違いなどの影響を完全には取り除けません。結果が食い違っている現状では、<span class="marker">因果関係は断定できない</span>、と書くのが資料に沿った表現です。</p>
 
       <h2>有機JASが認証しているもの</h2>
-      <p>そもそも有機JASは、生産方法についての認証です。決められた生産方法に沿って作られたことを第三者が確認する仕組みであり、健康や安全そのものを認証するものではありません。「有機であること」と「健康への影響」は、制度の上でも別の話として置かれています。</p>
+      <p>そもそも有機JASは、生産方法についての認証です。決められた生産方法に沿って作られたことを第三者が確認する仕組みであり、<span class="marker">健康や安全そのものを認証するものではありません</span>。「有機であること」と「健康への影響」は、制度の上でも別の話として置かれています。</p>
 
       <div class="summary">
         <h2>分かったこと</h2>
@@ -288,6 +313,34 @@ footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
       </div>
 
       <div class="fleuron" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+
+      <div class="books">
+        <h2>もっと詳しく知りたい方へ</h2>
+        <p>「オーガニック」というテーマを、もっと深く知りたい方へ。立場の違う本を並べています。読んだうえで、ご自身で判断してみてください。</p>
+        <div class="book-list">
+          <div class="book-card">
+            <img src="/assets/img-cf1b0edfc6e0.jpg" alt="『シン・オーガニック―土壌・微生物・タネのつながりをとりもどす』吉田太郎の表紙" width="834" height="1200" loading="lazy" />
+            <div class="b-body">
+              <h3>シン・オーガニック―土壌・微生物・タネのつながりをとりもどす</h3>
+              <p>吉田太郎／農山漁村文化協会</p>
+              <p class="b-stance">立場：オーガニックに肯定的</p>
+              <p class="b-price">2,530円（税込）</p>
+              <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17897724%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17897724%2F" target="_blank" rel="noopener sponsored">楽天ブックスで見る</a>
+            </div>
+          </div>
+          <div class="book-card">
+            <img src="/assets/img-ff189e4d2aae.jpg" alt="『食品添加物はなぜ嫌われるのか―食品情報を「正しく」読み解くリテラシー』畝山智香子の表紙" width="679" height="1000" loading="lazy" />
+            <div class="b-body">
+              <h3>食品添加物はなぜ嫌われるのか―食品情報を「正しく」読み解くリテラシー</h3>
+              <p>畝山智香子／化学同人</p>
+              <p class="b-stance">立場：検証する側（オーガニックの安全神話にも触れている本）</p>
+              <p class="b-price">2,200円（税込）</p>
+              <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16263926%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16263926%2F" target="_blank" rel="noopener sponsored">楽天ブックスで見る</a>
+            </div>
+          </div>
+        </div>
+        <p class="aff-note">※書籍のリンクはアフィリエイトリンクを含みます。価格は2026年11月24日に楽天ブックスで確認したものです。</p>
+      </div>
 
       <nav class="next-links prev-next" aria-label="前後の記事">
         <a class="btn ghost" href="/mutenka/" data-nav="mutenka">← 前の記事：無添加って本当に意味ない？意味ある？</a>
