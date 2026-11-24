@@ -186,6 +186,29 @@ figure.fig figcaption{font-size:12.5px;color:var(--gray-500);padding:8px 14px;bo
 .book-card .btn{margin-top:8px;min-height:40px;padding:8px 16px;font-size:13.5px}
 .books .aff-note{font-size:12px;color:var(--gray-500);margin:14px 0 0;text-align:right}
 
+/* ---------- products ---------- */
+.pr-note-top{font-size:12px;color:var(--gray-500);margin:0 0 18px}
+.prod-intro{font-size:15.5px;color:var(--gray-700);max-width:38em;margin:0 0 8px}
+.prod-cat{position:relative;font-size:21px;font-weight:800;line-height:1.6;margin:44px 0 20px;padding:0 0 10px 2px;border-bottom:4px double var(--line)}
+.prod-cat::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.prod-cat .cat-en{margin-left:12px;font-family:var(--latin);font-size:13.5px;font-weight:600;letter-spacing:.24em;font-variant-caps:all-small-caps;color:var(--wood)}
+.prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:640px){.prod-grid{grid-template-columns:1fr}}
+.prod-card{border:1.5px solid var(--line);border-radius:4px;background:var(--card);overflow:hidden;display:flex;flex-direction:column}
+.prod-card .p-thumb{border-bottom:1px solid var(--gray-200);overflow:hidden;background:#fff}
+.prod-card .p-thumb img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.prod-card .p-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.prod-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:10px;align-self:flex-start}
+.prod-card h3{font-size:16.5px;font-weight:700;line-height:1.65;margin:0 0 10px}
+.prod-price{font-size:21px;font-weight:700;color:var(--ink);margin:0;line-height:1.5}
+.prod-price .from{font-size:14px;font-weight:500;color:var(--gray-700)}
+.prod-price-note{font-size:11.5px;color:var(--gray-500);margin:2px 0 10px;line-height:1.6}
+.prod-meta{font-size:13.5px;color:var(--gray-700);margin:0 0 5px;line-height:1.7}
+.prod-meta .stars{color:var(--honey);letter-spacing:.08em}
+.prod-card .btn{margin-top:auto;align-self:flex-start}
+.prod-card .btn-wrap{margin-top:auto;padding-top:14px}
+.pr-note-full{font-size:12.5px;color:var(--gray-500);border-top:1px solid var(--gray-300);margin:48px 0 0;padding-top:18px;line-height:1.8}
+
 /* ---------- plain pages ---------- */
 .plain{padding:44px 0 10px}
 .plain h1{font-size:clamp(25px,5vw,32px);font-weight:800;margin:0 0 8px;line-height:1.5}
@@ -221,6 +244,7 @@ footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
       <a href="/organic/" data-nav="organic"><span class="nav-short">オーガニックの疑問</span><span class="nav-full">オーガニックって本当に体にいいの？</span></a>
       <a href="/jas/" data-nav="jas"><span class="nav-short">有機JASの疑問</span><span class="nav-full">有機JASマークがないとオーガニックじゃないの？</span></a>
       <a href="/chomiryo/" data-nav="chomiryo" aria-current="page"><span class="nav-short">調味料の選び方</span><span class="nav-full">無添加の調味料ってどう選ぶ？</span></a>
+      <a href="/products/" data-nav="products">商品ページ</a>
       <a href="/about/" data-nav="about">このサイトについて</a>
       <a href="/privacy/" data-nav="privacy" class="only-mobile">プライバシーポリシー</a>
     </nav>
@@ -357,6 +381,7 @@ footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
       <a href="/organic/" data-nav="organic">オーガニックって本当に体にいいの？</a>
       <a href="/jas/" data-nav="jas">有機JASマークがないとオーガニックじゃないの？</a>
       <a href="/chomiryo/" data-nav="chomiryo">無添加の調味料ってどう選ぶ？</a>
+      <a href="/products/" data-nav="products">商品ページ</a>
       <a href="/about/" data-nav="about">このサイトについて</a>
       <a href="/privacy/" data-nav="privacy">プライバシーポリシー</a>
     </nav>
