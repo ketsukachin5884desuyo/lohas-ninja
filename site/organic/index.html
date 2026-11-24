@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>オーガニックって本当に体にいいの？｜無添加とオーガニックの読み方ガイド</title>
+<meta name="description" content="有機食品は体にいいのか。栄養や健康への影響を調べた研究レビューと残留農薬の公的データ、有機JASが生産方法の認証であることを確かめる記事です。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#FAF4E8;
+  --ink:#40342A;
+  --accent:#7C8A4E;
+  --accent-deep:#5C6B36;
+  --wood:#7A5A3E;
+  --honey:#C9902E;
+  --gray-900:#463829;
+  --gray-700:#6E5C48;
+  --gray-500:#9A866B;
+  --gray-300:#D8C9A8;
+  --gray-200:#E7DCC2;
+  --gray-100:#EFE6D2;
+  --card:#FFFDF6;
+  --line:#7A5A3E;
+  --latin:"EB Garamond","Shippori Mincho",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#211A12;
+    --ink:#F1E8D4;
+    --accent:#A9B878;
+    --accent-deep:#BECB96;
+    --wood:#C7A26E;
+    --honey:#DCA94E;
+    --gray-900:#E9DCC2;
+    --gray-700:#C8B99E;
+    --gray-500:#A08D6F;
+    --gray-300:#5A4A36;
+    --gray-200:#453829;
+    --gray-100:#2D2418;
+    --card:#2B2115;
+    --line:#C7A26E;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+  font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.mincho{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
+a{color:var(--ink)}
+img,svg{display:block;max-width:100%}
+button,[role="button"],summary{min-height:2.25rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.wrap-wide{max-width:1060px;margin:0 auto;padding:0 20px}
+
+/* ---------- header ---------- */
+.site-head{border-bottom:2px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:50}
+.site-head-in{max-width:1060px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:17px;letter-spacing:.02em;text-decoration:none;line-height:1.4;padding:10px 0}
+.brand small{display:block;font-family:var(--latin);font-weight:600;font-size:12.5px;color:var(--wood);letter-spacing:.3em;font-variant-caps:all-small-caps;margin-top:2px}
+.main-nav{display:flex;gap:4px}
+.main-nav a{text-decoration:none;font-size:13.5px;font-weight:500;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:2px}
+.main-nav a:hover{background:var(--gray-100)}
+.main-nav a[aria-current="page"]{color:var(--accent-deep);box-shadow:inset 0 -3px 0 var(--accent)}
+.burger{display:none;background:none;border:1.5px solid var(--line);border-radius:3px;width:44px;height:44px;cursor:pointer;padding:10px}
+.burger span{display:block;height:2px;background:var(--ink);margin:5px 0}
+@media (max-width:760px){
+  .burger{display:block}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:2px solid var(--line);flex-direction:column;padding:8px 16px 16px}
+  .main-nav.open{display:flex}
+  .main-nav a{border-bottom:1px solid var(--gray-200);font-size:15px}
+  .main-nav a:last-child{border-bottom:none}
+  .site-head-in{position:relative}
+}
+
+/* ---------- pages ---------- */
+[data-page]{display:none}
+[data-page].active{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){[data-page].active{animation:none} html{scroll-behavior:auto}}
+
+/* ---------- top ---------- */
+.hero{padding:56px 0 8px}
+.hero-en{font-family:var(--latin);font-style:italic;font-size:16.5px;font-weight:600;letter-spacing:.2em;font-variant-caps:small-caps;color:var(--wood);margin:0 0 14px}
+.hero .kicker{display:inline-block;background:var(--honey);color:#3A2A16;font-size:12px;font-weight:700;letter-spacing:.18em;padding:4px 12px;border-radius:2px}
+.hero h1{font-size:clamp(30px,6vw,44px);font-weight:800;line-height:1.45;margin:20px 0 16px;letter-spacing:.01em}
+.hero h1 .marker{background:linear-gradient(transparent 62%, rgba(201,144,46,.38) 62%)}
+.hero p.lead{font-size:16.5px;color:var(--gray-700);max-width:34em;margin:0 0 28px}
+.hero-fig{margin:8px 0 0;border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:150px 150px 3px 3px;overflow:hidden;background:var(--card)}
+.hero-fig img{width:100%;height:auto}
+.hero-fig figcaption{font-size:12.5px;color:var(--gray-500);padding:8px 14px;border-top:1px solid var(--gray-200)}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;max-width:400px;margin:38px auto 4px;color:var(--wood)}
+.ornament .fleuron-svg{width:118px;height:24px;flex:none}
+.fleuron{display:flex;justify-content:center;margin:40px auto 6px;color:var(--wood)}
+.fleuron .fleuron-svg{width:118px;height:24px}
+.section{padding:52px 0 8px}
+.section-head{position:relative;display:flex;align-items:baseline;gap:14px;border-bottom:4px double var(--line);padding-bottom:12px;margin-bottom:28px}
+.section-head::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.section-head h2{font-size:24px;font-weight:800;margin:0}
+.section-head .no{color:var(--honey);font-family:"Shippori Mincho",serif;font-weight:800;font-size:15px}
+.section-head .sec-en{margin-left:auto;font-family:var(--latin);font-size:14.5px;font-weight:600;letter-spacing:.28em;font-variant-caps:all-small-caps;color:var(--wood);white-space:nowrap}
+@media (max-width:640px){.section-head .sec-en{display:none}}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:640px){.cards{grid-template-columns:1fr}}
+.card{border:1.5px solid var(--line);border-radius:72px 72px 4px 4px;background:var(--card);text-decoration:none;display:flex;flex-direction:column;overflow:hidden;transition:transform .15s ease}
+.card:hover{transform:translateY(-3px)}
+.card .thumb{border-bottom:1px solid var(--gray-200);border-radius:70px 70px 0 0;overflow:hidden}
+.card .thumb img{width:100%;aspect-ratio:400/170;object-fit:cover}
+.card .body{padding:18px 20px 20px}
+.card .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:10px}
+.card h3{font-size:18.5px;font-weight:700;line-height:1.6;margin:0 0 8px}
+.card p{font-size:13.5px;color:var(--gray-700);line-height:1.8;margin:0}
+.card .more{margin-top:14px;font-size:13px;font-weight:700;color:var(--accent-deep)}
+.about-box{border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:2px;padding:26px 28px;background:var(--card)}
+.about-box h2{font-size:21px;margin:0 0 12px;font-weight:800}
+.about-box p{margin:0 0 10px;color:var(--gray-700);font-size:15px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 22px;background:var(--accent-deep);color:#FFFDF6;text-decoration:none;font-weight:700;font-size:14.5px;border-radius:3px;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+
+/* ---------- article ---------- */
+.article{padding:44px 0 10px}
+.crumb{font-size:12.5px;color:var(--gray-500);margin-bottom:22px}
+.crumb a{color:var(--gray-500)}
+.article .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:14px}
+.article h1{font-size:clamp(26px,5.4vw,36px);font-weight:800;line-height:1.55;margin:0 0 14px}
+.article .date{font-family:var(--latin),"Noto Sans JP",sans-serif;font-size:14px;letter-spacing:.04em;color:var(--gray-500);margin-bottom:26px}
+.article h2{position:relative;font-size:22px;font-weight:800;line-height:1.6;margin:46px 0 16px;padding:0 0 10px 2px;border-bottom:4px double var(--line)}
+.article h2::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.article p.dropcap::first-letter{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:800;font-size:3.15em;line-height:.82;float:left;padding:7px 10px 0 0;color:var(--wood)}
+.article h3{font-size:17.5px;font-weight:700;margin:32px 0 10px}
+.article p{margin:0 0 18px}
+.article ul,.article ol{margin:0 0 18px;padding-left:1.4em}
+.article li{margin-bottom:8px}
+figure.fig{margin:30px 0;border:1.5px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+figure.fig figcaption{font-size:12.5px;color:var(--gray-500);padding:8px 14px;border-top:1px solid var(--gray-200)}
+.point{border:1.5px solid var(--line);border-radius:4px;padding:20px 24px;margin:30px 0;background:var(--gray-100)}
+.point .pt{font-family:"Shippori Mincho",serif;font-weight:800;font-size:16px;margin:0 0 10px}
+.point .pt::before{content:"";display:inline-block;width:8px;height:8px;background:var(--honey);transform:rotate(45deg);margin-right:11px;vertical-align:2px}
+.point p,.point ul{margin-bottom:6px;font-size:15px}
+.summary{border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:2px;padding:24px 26px;margin:40px 0;background:var(--card)}
+.summary h2{border:none;padding:0;margin:0 0 14px;font-size:20px}
+.summary h2::after{display:none}
+.summary ul{margin:0;padding-left:1.3em}
+.summary li{margin-bottom:9px}
+.sources{margin:44px 0 6px;border-top:1px solid var(--gray-300);padding-top:20px}
+.sources h2{font-size:16px;border:none;padding:0;margin:0 0 12px}
+.sources h2::after{display:none}
+.sources ul{list-style:none;padding:0;margin:0}
+.sources li{font-size:13px;color:var(--gray-700);margin-bottom:10px;line-height:1.7;word-break:break-all}
+.sources a{color:var(--accent-deep)}
+.next-links{display:flex;flex-wrap:wrap;gap:12px;margin:36px 0 10px}
+
+/* ---------- plain pages ---------- */
+.plain{padding:44px 0 10px}
+.plain h1{font-size:clamp(25px,5vw,32px);font-weight:800;margin:0 0 8px;line-height:1.5}
+.plain h2{position:relative;font-size:19px;font-weight:800;margin:36px 0 12px;padding:0 0 9px 2px;border-bottom:4px double var(--line)}
+.plain h2::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.plain p{margin:0 0 16px}
+.plain ul{margin:0 0 16px;padding-left:1.4em}
+.plain li{margin-bottom:7px}
+
+/* ---------- footer ---------- */
+footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:20px}
+.foot-nav a{text-decoration:none;font-size:13.5px;padding:8px 2px;min-height:36px;display:inline-flex;align-items:center}
+.foot-nav a:hover{color:var(--accent-deep)}
+.copy{font-family:var(--latin),"Noto Sans JP",sans-serif;font-size:13.5px;letter-spacing:.05em;color:var(--gray-500)}
+.foot-ornament{margin:0 auto 22px}
+</style>
+
+<link rel="canonical" href="https://lohas.o-oku.jp/organic/" />
+<meta property="og:title" content="オーガニックって本当に体にいいの？｜無添加とオーガニックの読み方ガイド" />
+<meta property="og:description" content="有機食品は体にいいのか。栄養や健康への影響を調べた研究レビューと残留農薬の公的データ、有機JASが生産方法の認証であることを確かめる記事です。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://lohas.o-oku.jp/organic/" />
+</head>
+<body>
+<header class="site-head">
+  <div class="site-head-in">
+    <a class="brand" href="/" data-nav="top">無添加とオーガニックの読み方ガイド<small>MUTENKA &amp; ORGANIC LABEL GUIDE</small></a>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="メインナビゲーション">
+      <a href="/" data-nav="top">トップ</a>
+      <a href="/mutenka/" data-nav="mutenka">無添加の疑問</a>
+      <a href="/organic/" data-nav="organic" aria-current="page">オーガニックの疑問</a>
+      <a href="/jas/" data-nav="jas">有機JASの疑問</a>
+      <a href="/chomiryo/" data-nav="chomiryo">調味料の選び方</a>
+      <a href="/about/" data-nav="about">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section data-page="organic" class="active">
+  <div class="wrap">
+    <article class="article">
+      <p class="crumb"><a href="/" data-nav="top">トップ</a> ＞ オーガニックって本当に体にいいの？</p>
+      <span class="tag">研究データ</span>
+      <h1>オーガニックって本当に体にいいの？</h1>
+      <p class="date">公開：2026年11月 ／ 資料確認：2026年11月時点</p>
+
+      <p class="dropcap">「オーガニック（有機）食品は体にいい」とよく言われます。この問いに対して、研究の世界では何が示されているのでしょうか。代表的なレビュー論文と観察研究を、対象範囲に注意しながら並べてみます。</p>
+
+      <figure class="fig">
+        <svg viewBox="0 0 720 260" role="img" aria-label="畑で育つ野菜のイラスト" width="100%">
+          <rect width="720" height="260" fill="#EFE6D2"/>
+          <rect x="0" y="196" width="720" height="64" fill="#E4D5B4"/>
+          <path d="M120 196 q14-56 52-68 M158 196 q-4-48 26-70 M140 196 q24-36 56-40" stroke="#40342A" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <circle cx="142" cy="140" r="26" fill="#C9902E"/>
+          <path d="M330 196 q14-56 52-68 M368 196 q-4-48 26-70 M350 196 q24-36 56-40" stroke="#40342A" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <circle cx="352" cy="140" r="26" fill="#C9902E"/>
+          <path d="M540 196 q12-44 44-54 M572 196 q-2-38 22-56" stroke="#40342A" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <circle cx="556" cy="152" r="20" fill="#C9902E"/>
+          <circle cx="636" cy="52" r="22" fill="none" stroke="#C9902E" stroke-width="4"/>
+          <path d="M60 60 q30-18 60 0 M90 44 v-14" stroke="#40342A" stroke-width="3" fill="none"/>
+        </svg>
+        <figcaption>有機栽培は「生産方法」についての取り組みです。健康との関係は、研究ごとに別の問いに分けられます</figcaption>
+      </figure>
+
+      <h2>2012年の系統的レビュー：栄養価に強い証拠は見つからず</h2>
+      <p>スタンフォード大学の研究グループによる系統的レビュー（Annals of Internal Medicine, 2012年）では、既存の研究を広く集めて比較した結果、有機食品が有意に栄養価が高いという強い証拠は見つかりませんでした。また、健康への影響を直接調べたヒト研究は3件のみで、いずれも有意差はなかったと報告されています。</p>
+      <p>「証拠が見つからなかった」は「差がないと証明された」とは別の表現です。このレビューが示したのは、当時までの研究の蓄積では、栄養価の明確な上乗せを確認できなかった、という到達点です。</p>
+
+      <h2>2014年のメタ分析：作物では成分に差という結果</h2>
+      <p>一方、Barańskiらによるメタ分析（British Journal of Nutrition, 2014年）は、作物のみを対象とした研究で、ポリフェノール類などの成分は有機作物で高いという結果を示しました。</p>
+      <p>2012年のレビューと2014年の分析は、対象範囲が違います。前者は食品全体と健康影響まで含めた広い問い、後者は作物に含まれる成分という狭い問いです。対象が違うため、この2つは単純には対立しません。「栄養成分の含有量に差がある部分がある」ことと「食べた人の健康に差が出る」ことは、別の問いとして分けて読む必要があります。</p>
+
+      <div class="point">
+        <p class="pt">2つの研究の対象範囲</p>
+        <ul>
+          <li>2012年 系統的レビュー：有機食品全般の栄養価と、健康への影響（ヒト研究）</li>
+          <li>2014年 メタ分析：作物のみ。有機作物と慣行作物の成分の比較</li>
+        </ul>
+      </div>
+
+      <figure class="fig">
+        <svg viewBox="0 0 720 240" role="img" aria-label="研究論文を読み比べるイラスト" width="100%">
+          <rect width="720" height="240" fill="#EFE6D2"/>
+          <rect x="90" y="36" width="230" height="168" rx="4" fill="#FFFDF6" stroke="#40342A" stroke-width="3" transform="rotate(-3 205 120)"/>
+          <rect x="112" y="62" width="120" height="13" fill="#7C8A4E" transform="rotate(-3 205 120)"/>
+          <rect x="112" y="92" width="180" height="8" fill="#DACBA9" transform="rotate(-3 205 120)"/>
+          <rect x="112" y="110" width="180" height="8" fill="#DACBA9" transform="rotate(-3 205 120)"/>
+          <rect x="112" y="128" width="130" height="8" fill="#DACBA9" transform="rotate(-3 205 120)"/>
+          <rect x="400" y="36" width="230" height="168" rx="4" fill="#FFFDF6" stroke="#40342A" stroke-width="3" transform="rotate(3 515 120)"/>
+          <rect x="422" y="62" width="120" height="13" fill="#40342A" transform="rotate(3 515 120)"/>
+          <rect x="422" y="92" width="180" height="8" fill="#DACBA9" transform="rotate(3 515 120)"/>
+          <rect x="422" y="110" width="180" height="8" fill="#DACBA9" transform="rotate(3 515 120)"/>
+          <rect x="422" y="128" width="130" height="8" fill="#DACBA9" transform="rotate(3 515 120)"/>
+        </svg>
+        <figcaption>研究を比べるときは、結論だけでなく「何を対象にした研究か」を先に確認します</figcaption>
+      </figure>
+
+      <h2>残留農薬についてのデータ</h2>
+      <p>残留農薬については、有機食品のほうが検出率が低い一方で、基準値超過の差は小さい、というのがレビューで示された傾向です。</p>
+      <p>日本の集計では、令和6年度に約297万件の検査が行われ、農薬が検出されたのは0.34%、基準値を超過したのは0.008%でした（2026年11月時点の当サイト調べ。有機・慣行を分けた集計ではありません）。これは食品全体の集計であり、有機食品だけを取り出した数字ではない点に注意が必要です。</p>
+
+      <h2>観察研究の結果は食い違っている</h2>
+      <p>有機食品をよく食べる人とそうでない人を追跡する観察研究では、結果が食い違っています。フランスのNutriNet-Santé研究（2018年）は、有機食品の摂取頻度とがんの発生に関連を報告しました。一方、英国のMillion Women Study（2014年）は、全がんの発生の低下は見られなかったと報告しています。</p>
+      <p>観察研究は、食生活以外の生活習慣の違いなどの影響を完全には取り除けません。結果が食い違っている現状では、因果関係は断定できない、と書くのが資料に沿った表現です。</p>
+
+      <h2>有機JASが認証しているもの</h2>
+      <p>そもそも有機JASは、生産方法についての認証です。決められた生産方法に沿って作られたことを第三者が確認する仕組みであり、健康や安全そのものを認証するものではありません。「有機であること」と「健康への影響」は、制度の上でも別の話として置かれています。</p>
+
+      <div class="summary">
+        <h2>分かったこと</h2>
+        <ul>
+          <li>2012年の系統的レビューでは、有機食品が有意に栄養価が高いという強い証拠は見つからず、健康影響を調べたヒト研究3件では有意差はなかった</li>
+          <li>2014年のメタ分析（作物のみ対象）では、ポリフェノール類などの成分は有機作物で高いという結果が出ており、対象範囲が違うため2012年のレビューと単純には対立しない</li>
+          <li>残留農薬は有機食品で検出率が低い一方、基準値超過の差は小さい。日本の令和6年度の集計（約297万件）では検出0.34%・基準値超過0.008%（有機・慣行別の集計ではない）</li>
+          <li>観察研究の結果は食い違っており、因果関係は断定できない</li>
+          <li>有機JASは生産方法についての認証であり、健康や安全そのものの認証ではない</li>
+        </ul>
+      </div>
+
+      <div class="sources">
+        <h2>出典</h2>
+        <ul>
+          <li>Smith-Spangler C. et al. "Are Organic Foods Safer or Healthier Than Conventional Alternatives?: A Systematic Review" Annals of Internal Medicine, 2012<br><a href="https://www.acpjournals.org/doi/10.7326/0003-4819-157-5-201209040-00007" target="_blank" rel="noopener">https://www.acpjournals.org/doi/10.7326/0003-4819-157-5-201209040-00007</a></li>
+          <li>Barański M. et al. "Higher antioxidant and lower cadmium concentrations and lower incidence of pesticide residues in organically grown crops" British Journal of Nutrition, 2014<br><a href="https://www.cambridge.org/core/journals/british-journal-of-nutrition" target="_blank" rel="noopener">https://www.cambridge.org/core/journals/british-journal-of-nutrition</a></li>
+          <li>Baudry J. et al. "Association of Frequency of Organic Food Consumption With Cancer Risk" JAMA Internal Medicine（NutriNet-Santé）, 2018／Bradbury K.E. et al. Million Women Study, British Journal of Cancer, 2014</li>
+          <li>厚生労働省「食品中の残留農薬等検査結果」令和6年度集計<br><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/zanryu/index.html" target="_blank" rel="noopener">https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/zanryu/index.html</a></li>
+          <li>農林水産省「有機JAS制度について」<br><a href="https://www.maff.go.jp/j/jas/jas_kikaku/yuuki.html" target="_blank" rel="noopener">https://www.maff.go.jp/j/jas/jas_kikaku/yuuki.html</a></li>
+        </ul>
+      </div>
+
+      <div class="fleuron" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+
+      <div class="next-links">
+        <a class="btn ghost" href="/" data-nav="top">トップへ戻る</a>
+        <a class="btn" href="/jas/" data-nav="jas">次の記事：有機JASマークがないとオーガニックじゃないの？</a>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap-wide">
+    <nav class="foot-nav" aria-label="フッターナビゲーション">
+      <a href="/" data-nav="top">トップ</a>
+      <a href="/mutenka/" data-nav="mutenka">無添加って本当に意味ない？意味ある？</a>
+      <a href="/organic/" data-nav="organic">オーガニックって本当に体にいいの？</a>
+      <a href="/jas/" data-nav="jas">有機JASマークがないとオーガニックじゃないの？</a>
+      <a href="/chomiryo/" data-nav="chomiryo">無添加の調味料ってどう選ぶ？</a>
+      <a href="/about/" data-nav="about">このサイトについて</a>
+      <a href="/privacy/" data-nav="privacy">プライバシーポリシー</a>
+    </nav>
+    <div class="ornament foot-ornament" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+    <p class="copy">© 2026 無添加とオーガニックの読み方ガイド</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var nav = document.getElementById("mainNav");
+  var burger = document.getElementById("burger");
+  if (nav && burger) {
+    burger.addEventListener("click", function(){
+      var open = nav.classList.toggle("open");
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+})();
+</script>
+</body>
+</html>
