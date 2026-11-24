@@ -117,12 +117,12 @@ button,[role="button"],summary{min-height:2.25rem}
 .card{border:1.5px solid var(--line);border-radius:72px 72px 4px 4px;background:var(--card);text-decoration:none;display:flex;flex-direction:column;overflow:hidden;transition:transform .15s ease}
 .card:hover{transform:translateY(-3px)}
 .card .thumb{border-bottom:1px solid var(--gray-200);border-radius:70px 70px 0 0;overflow:hidden}
-.card .thumb img{width:100%;aspect-ratio:400/170;object-fit:cover}
-.card .body{padding:18px 20px 20px}
+.card .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
 .card .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:10px}
 .card h3{font-size:18.5px;font-weight:700;line-height:1.6;margin:0 0 8px}
 .card p{font-size:13.5px;color:var(--gray-700);line-height:1.8;margin:0}
-.card .more{margin-top:14px;font-size:13px;font-weight:700;color:var(--accent-deep)}
+.card .more{margin-top:auto;padding-top:14px;font-size:13px;font-weight:700;color:var(--accent-deep)}
 .about-box{border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:2px;padding:26px 28px;background:var(--card)}
 .about-box h2{font-size:21px;margin:0 0 12px;font-weight:800}
 .about-box p{margin:0 0 10px;color:var(--gray-700);font-size:15px}
@@ -144,6 +144,7 @@ button,[role="button"],summary{min-height:2.25rem}
 .article ul,.article ol{margin:0 0 18px;padding-left:1.4em}
 .article li{margin-bottom:8px}
 figure.fig{margin:30px 0;border:1.5px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+figure.fig img{width:100%;height:auto}
 figure.fig figcaption{font-size:12.5px;color:var(--gray-500);padding:8px 14px;border-top:1px solid var(--gray-200)}
 .point{border:1.5px solid var(--line);border-radius:4px;padding:20px 24px;margin:30px 0;background:var(--gray-100)}
 .point .pt{font-family:"Shippori Mincho",serif;font-weight:800;font-size:16px;margin:0 0 10px}
@@ -224,19 +225,19 @@ footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
       <div class="section-head"><span class="no">特集</span><h2>表示の疑問を確かめる</h2><span class="sec-en" aria-hidden="true">FEATURED ARTICLES</span></div>
       <div class="cards">
         <a class="card" href="/mutenka/" data-nav="mutenka">
-          <span class="thumb"><img src="/assets/img-743d97f3c05c.webp" alt="グラノーラのパッケージを両手で持ち、原材料表示のラベルを読む手元の写真" width="2096" height="1184" loading="lazy" /></span>
+          <span class="thumb"><img src="/assets/img-743d97f3c05c.webp" alt="グラノーラのパッケージを両手で持ち、原材料表示のラベルを読む手元の写真" width="1600" height="1200" loading="lazy" /></span>
           <span class="body"><span class="tag">表示の意味</span><h3>無添加って本当に意味ない？意味ある？</h3><p>「無添加」という言葉に統一的な定義はあるのか。消費者庁のガイドラインと、添加物の評価の仕組みから確かめます。</p><span class="more">記事を読む →</span></span>
         </a>
         <a class="card" href="/organic/" data-nav="organic">
-          <span class="thumb"><img src="/assets/img-fbc460b09a80.webp" alt="ヨーロッパの朝市で木箱に並ぶトマトや人参、葉物野菜の写真" width="1920" height="1280" loading="lazy" /></span>
+          <span class="thumb"><img src="/assets/img-fbc460b09a80.webp" alt="ヨーロッパの朝市で木箱に並ぶトマトや人参、葉物野菜の写真" width="1600" height="1200" loading="lazy" /></span>
           <span class="body"><span class="tag">研究データ</span><h3>オーガニックって本当に体にいいの？</h3><p>栄養価や健康への影響について、代表的なレビュー論文と観察研究が何を示しているかを整理します。</p><span class="more">記事を読む →</span></span>
         </a>
         <a class="card" href="/jas/" data-nav="jas">
-          <span class="thumb"><img src="/assets/img-a037f9f38606.webp" alt="夕方の光に照らされた麦畑と、奥に村と教会が見える田園風景の写真" width="2096" height="1184" loading="lazy" /></span>
+          <span class="thumb"><img src="/assets/img-a037f9f38606.webp" alt="夕方の光に照らされた麦畑と、奥に村と教会が見える田園風景の写真" width="1600" height="1200" loading="lazy" /></span>
           <span class="body"><span class="tag">制度の仕組み</span><h3>有機JASマークがないとオーガニックじゃないの？</h3><p>マークがない食品に「有機」と書けない理由と、マークの有無が意味する範囲を、農林水産省の説明から読みます。</p><span class="more">記事を読む →</span></span>
         </a>
         <a class="card" href="/chomiryo/" data-nav="chomiryo">
-          <span class="thumb"><img src="/assets/img-0fec3049b325.webp" alt="木の棚に並んだ調味料の瓶と、「醤油」「味噌」の和紙ラベルが付いた陶器の壺の写真" width="1920" height="1280" loading="lazy" /></span>
+          <span class="thumb"><img src="/assets/img-0fec3049b325.webp" alt="木の棚に並んだ調味料の瓶と、「醤油」「味噌」の和紙ラベルが付いた陶器の壺の写真" width="1600" height="1200" loading="lazy" /></span>
           <span class="body"><span class="tag">表示の読み方</span><h3>無添加の調味料ってどう選ぶ？</h3><p>「調味料（アミノ酸等）」や「本醸造」という表記の意味など、調味料の原材料表示を読むための基礎をまとめます。</p><span class="more">記事を読む →</span></span>
         </a>
       </div>
