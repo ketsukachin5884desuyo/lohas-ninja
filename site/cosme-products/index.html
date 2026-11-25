@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>世間で人気のオーガニック・ナチュラルコスメ｜無添加とオーガニックの読み方ガイド</title>
+<meta name="description" content="@cosmeで実際に多くの人から支持されているオーガニック・ナチュラル系のコスメを、クチコミ件数や評価などの数字と一緒に並べたページです。表示の読み方をふまえて選ぶための材料に。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#FAF4E8;
+  --ink:#40342A;
+  --accent:#7C8A4E;
+  --accent-deep:#5C6B36;
+  --wood:#7A5A3E;
+  --honey:#C9902E;
+  --gray-900:#463829;
+  --gray-700:#6E5C48;
+  --gray-500:#9A866B;
+  --gray-300:#D8C9A8;
+  --gray-200:#E7DCC2;
+  --gray-100:#EFE6D2;
+  --card:#FFFDF6;
+  --line:#7A5A3E;
+  --latin:"EB Garamond","Shippori Mincho",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#211A12;
+    --ink:#F1E8D4;
+    --accent:#A9B878;
+    --accent-deep:#BECB96;
+    --wood:#C7A26E;
+    --honey:#DCA94E;
+    --gray-900:#E9DCC2;
+    --gray-700:#C8B99E;
+    --gray-500:#A08D6F;
+    --gray-300:#5A4A36;
+    --gray-200:#453829;
+    --gray-100:#2D2418;
+    --card:#2B2115;
+    --line:#C7A26E;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+  font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.mincho{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
+a{color:var(--ink)}
+img,svg{display:block;max-width:100%}
+button,[role="button"],summary{min-height:2.25rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.wrap-wide{max-width:1060px;margin:0 auto;padding:0 20px}
+
+/* ---------- header ---------- */
+.site-head{border-bottom:2px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:50}
+.site-head-in{max-width:1060px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:17px;letter-spacing:.02em;text-decoration:none;line-height:1.4;padding:10px 0}
+.brand small{display:block;font-family:var(--latin);font-weight:600;font-size:12.5px;color:var(--wood);letter-spacing:.3em;font-variant-caps:all-small-caps;margin-top:2px}
+.main-nav{display:flex;gap:4px}
+.main-nav a{text-decoration:none;font-size:13.5px;font-weight:500;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:2px}
+.main-nav a:hover{background:var(--gray-100)}
+.main-nav a[aria-current="page"]{color:var(--accent-deep);box-shadow:inset 0 -3px 0 var(--accent)}
+.burger{display:none;background:none;border:1.5px solid var(--line);border-radius:3px;width:44px;height:44px;cursor:pointer;padding:10px;flex:none}
+.burger span{display:block;height:2px;background:var(--ink);margin:5px 0}
+.nav-full{display:none}
+.main-nav a.only-mobile{display:none}
+@media (max-width:760px){
+  .burger{display:block}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:2px solid var(--line);flex-direction:column;padding:8px 16px 16px;box-shadow:0 14px 24px rgba(64,52,42,.14)}
+  .main-nav.open{display:flex}
+  .main-nav a{border-bottom:1px solid var(--gray-200);font-size:15px;line-height:1.6}
+  .main-nav a:last-child{border-bottom:none}
+  .main-nav a.only-mobile{display:inline-flex}
+  .nav-short{display:none}
+  .nav-full{display:inline}
+  .site-head-in{position:relative}
+}
+
+/* ---------- pages ---------- */
+[data-page]{display:none}
+[data-page].active{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){[data-page].active{animation:none} html{scroll-behavior:auto}}
+
+/* ---------- top ---------- */
+.hero{padding:56px 0 8px}
+.hero-en{font-family:var(--latin);font-style:italic;font-size:16.5px;font-weight:600;letter-spacing:.2em;font-variant-caps:small-caps;color:var(--wood);margin:0 0 14px}
+.hero .kicker{display:inline-block;background:var(--honey);color:#3A2A16;font-size:12px;font-weight:700;letter-spacing:.18em;padding:4px 12px;border-radius:2px}
+.hero h1{font-size:clamp(30px,6vw,44px);font-weight:800;line-height:1.45;margin:20px 0 16px;letter-spacing:.01em}
+.hero h1 .marker{background:linear-gradient(transparent 62%, rgba(201,144,46,.38) 62%)}
+.hero p.lead{font-size:16.5px;color:var(--gray-700);max-width:34em;margin:0 0 28px}
+.hero-fig{margin:8px 0 0;border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:150px 150px 3px 3px;overflow:hidden;background:var(--card)}
+.hero-fig img{width:100%;height:auto}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;max-width:400px;margin:38px auto 4px;color:var(--wood)}
+.ornament .fleuron-svg{width:118px;height:24px;flex:none}
+.fleuron{display:flex;justify-content:center;margin:40px auto 6px;color:var(--wood)}
+.fleuron .fleuron-svg{width:118px;height:24px}
+.section{padding:52px 0 8px}
+.section-head{position:relative;display:flex;align-items:baseline;gap:14px;border-bottom:4px double var(--line);padding-bottom:12px;margin-bottom:28px}
+.section-head::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.section-head h2{font-size:24px;font-weight:800;margin:0}
+.section-head .no{color:var(--honey);font-family:"Shippori Mincho",serif;font-weight:800;font-size:15px}
+.section-head .sec-en{margin-left:auto;font-family:var(--latin);font-size:14.5px;font-weight:600;letter-spacing:.28em;font-variant-caps:all-small-caps;color:var(--wood);white-space:nowrap}
+@media (max-width:640px){.section-head .sec-en{display:none}}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:640px){.cards{grid-template-columns:1fr}}
+.card{border:1.5px solid var(--line);border-radius:72px 72px 4px 4px;background:var(--card);text-decoration:none;display:flex;flex-direction:column;overflow:hidden;transition:transform .15s ease}
+.card:hover{transform:translateY(-3px)}
+.card .thumb{border-bottom:1px solid var(--gray-200);border-radius:70px 70px 0 0;overflow:hidden}
+.card .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.card .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:10px}
+.card h3{font-size:18.5px;font-weight:700;line-height:1.6;margin:0 0 8px}
+.card p{font-size:13.5px;color:var(--gray-700);line-height:1.8;margin:0}
+.card .more{margin-top:auto;padding-top:14px;font-size:13px;font-weight:700;color:var(--accent-deep)}
+.about-box{border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:2px;padding:26px 28px;background:var(--card)}
+.about-box h2{font-size:21px;margin:0 0 12px;font-weight:800}
+.about-box p{margin:0 0 10px;color:var(--gray-700);font-size:15px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 22px;background:var(--accent-deep);color:#FFFDF6;text-decoration:none;font-weight:700;font-size:14.5px;border-radius:3px;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+
+/* ---------- article ---------- */
+.article{padding:44px 0 10px}
+.crumb{font-size:12.5px;color:var(--gray-500);margin-bottom:22px}
+.crumb a{color:var(--gray-500)}
+.article .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:14px}
+.article h1{font-size:clamp(26px,5.4vw,36px);font-weight:800;line-height:1.55;margin:0 0 14px}
+.article .date{font-family:var(--latin),"Noto Sans JP",sans-serif;font-size:14px;letter-spacing:.04em;color:var(--gray-500);margin-bottom:26px}
+.article h2{position:relative;font-size:22px;font-weight:800;line-height:1.6;margin:46px 0 16px;padding:0 0 10px 2px;border-bottom:4px double var(--line)}
+.article h2::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.article p.dropcap::first-letter{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:800;font-size:3.15em;line-height:.82;float:left;padding:7px 10px 0 0;color:var(--wood)}
+.article h3{font-size:17.5px;font-weight:700;margin:32px 0 10px}
+.article p{margin:0 0 18px}
+.article ul,.article ol{margin:0 0 18px;padding-left:1.4em}
+.article li{margin-bottom:8px}
+figure.fig{margin:30px 0;border:1.5px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+figure.fig img{width:100%;height:auto}
+.point{border:1.5px solid var(--line);border-radius:4px;padding:20px 24px;margin:30px 0;background:var(--gray-100)}
+.point .pt{font-family:"Shippori Mincho",serif;font-weight:800;font-size:16px;margin:0 0 10px}
+.point .pt::before{content:"";display:inline-block;width:8px;height:8px;background:var(--honey);transform:rotate(45deg);margin-right:11px;vertical-align:2px}
+.point p,.point ul{margin-bottom:6px;font-size:15px}
+.summary{border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:2px;padding:24px 26px;margin:40px 0;background:var(--card)}
+.summary h2{border:none;padding:0;margin:0 0 14px;font-size:20px}
+.summary h2::after{display:none}
+.summary ul{margin:0;padding-left:1.3em}
+.summary li{margin-bottom:9px}
+.sources{margin:44px 0 6px;border-top:1px solid var(--gray-300);padding-top:20px}
+.sources h2{font-size:16px;border:none;padding:0;margin:0 0 12px}
+.sources h2::after{display:none}
+.sources ul{list-style:none;padding:0;margin:0}
+.sources li{font-size:13px;color:var(--gray-700);margin-bottom:10px;line-height:1.7;word-break:break-all}
+.sources a{color:var(--accent-deep)}
+.next-links{display:flex;flex-wrap:wrap;gap:12px;margin:36px 0 10px}
+.next-links.prev-next .btn{flex:1 1 260px;line-height:1.65;white-space:normal;text-align:left}
+@media (max-width:640px){.next-links.prev-next .btn{flex-basis:100%}}
+
+/* ---------- marker / tables / books ---------- */
+.article .marker{background:linear-gradient(transparent 62%, rgba(201,144,46,.38) 62%);padding:0 1px}
+.article table{width:100%;border-collapse:collapse;margin:6px 0 22px;font-size:14.5px;line-height:1.75;background:var(--card)}
+.article th,.article td{border:1px solid var(--gray-300);padding:10px 14px;text-align:left;vertical-align:top;font-weight:400}
+.article thead th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700;font-size:15px}
+.article tbody th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700}
+.point table{margin:2px 0 4px}
+.point thead th{background:var(--gray-200)}
+.books{margin:46px 0 8px}
+.books .book-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+@media (max-width:640px){.books .book-list{grid-template-columns:1fr}}
+.book-card{border:1.5px solid var(--line);border-radius:4px;background:var(--card);padding:18px;display:flex;gap:16px;height:100%}
+.book-card img{width:96px;height:auto;flex:none;align-self:flex-start;border:1px solid var(--gray-200)}
+.book-card .b-body{min-width:0;flex:1;display:flex;flex-direction:column}
+.book-card h3{font-size:15.5px;font-weight:700;margin:0 0 6px;line-height:1.6}
+.book-card p{font-size:13px;color:var(--gray-700);margin:0 0 5px;line-height:1.7}
+.book-card .b-stance{color:var(--accent-deep);font-weight:700}
+.book-card .b-price{font-size:15.5px;font-weight:700;color:var(--ink);margin:2px 0 12px}
+.book-card .btn{margin-top:auto;align-self:flex-start;min-height:40px;padding:8px 16px;font-size:13.5px}
+.books .aff-note{font-size:12px;color:var(--gray-500);margin:14px 0 0;text-align:right}
+
+/* ---------- products ---------- */
+.pr-note-top{font-size:12px;color:var(--gray-500);margin:0 0 18px}
+.prod-intro{font-size:15.5px;color:var(--gray-700);max-width:38em;margin:0 0 8px}
+.prod-cat{position:relative;font-size:21px;font-weight:800;line-height:1.6;margin:44px 0 20px;padding:0 0 10px 2px;border-bottom:4px double var(--line)}
+.prod-cat::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.prod-cat .cat-en{margin-left:12px;font-family:var(--latin);font-size:13.5px;font-weight:600;letter-spacing:.24em;font-variant-caps:all-small-caps;color:var(--wood)}
+.prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:640px){.prod-grid{grid-template-columns:1fr}}
+.prod-card{border:1.5px solid var(--line);border-radius:4px;background:var(--card);overflow:hidden;display:flex;flex-direction:column;height:100%}
+.prod-card .p-thumb{display:block;border-bottom:1px solid var(--gray-200);overflow:hidden;background:#fff}
+.prod-card .p-thumb img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.prod-card .p-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.prod-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:10px;align-self:flex-start}
+.prod-card h3{font-size:16.5px;font-weight:700;line-height:1.65;margin:0 0 10px}
+.prod-price{font-size:21px;font-weight:700;color:var(--ink);margin:0;line-height:1.5}
+.prod-price .from{font-size:14px;font-weight:500;color:var(--gray-700)}
+.prod-price-note{font-size:11.5px;color:var(--gray-500);margin:2px 0 10px;line-height:1.6}
+.prod-meta{font-size:13.5px;color:var(--gray-700);margin:0 0 5px;line-height:1.7}
+.prod-meta .stars{color:var(--honey);letter-spacing:.08em}
+.prod-card .btn{margin-top:auto;align-self:flex-start}
+.prod-card .btn-wrap{display:block;margin-top:auto;padding-top:14px}
+.pr-note-full{font-size:12.5px;color:var(--gray-500);border-top:1px solid var(--gray-300);margin:48px 0 0;padding-top:18px;line-height:1.8}
+
+/* ---------- plain pages ---------- */
+.plain{padding:44px 0 10px}
+.plain h1{font-size:clamp(25px,5vw,32px);font-weight:800;margin:0 0 8px;line-height:1.5}
+.plain h2{position:relative;font-size:19px;font-weight:800;margin:36px 0 12px;padding:0 0 9px 2px;border-bottom:4px double var(--line)}
+.plain h2::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.plain p{margin:0 0 16px}
+.plain ul{margin:0 0 16px;padding-left:1.4em}
+.plain li{margin-bottom:7px}
+
+/* ---------- footer ---------- */
+footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:20px}
+.foot-nav a{text-decoration:none;font-size:13.5px;padding:8px 2px;min-height:36px;display:inline-flex;align-items:center}
+.foot-nav a:hover{color:var(--accent-deep)}
+.copy{font-family:var(--latin),"Noto Sans JP",sans-serif;font-size:13.5px;letter-spacing:.05em;color:var(--gray-500)}
+.foot-ornament{margin:0 auto 22px}
+</style>
+
+<link rel="canonical" href="https://organic.aikotoba.jp/cosme-products/" />
+<meta property="og:title" content="世間で人気のオーガニック・ナチュラルコスメ｜無添加とオーガニックの読み方ガイド" />
+<meta property="og:description" content="@cosmeで実際に多くの人から支持されているオーガニック・ナチュラル系のコスメを、クチコミ件数や評価などの数字と一緒に並べたページです。表示の読み方をふまえて選ぶための材料に。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://organic.aikotoba.jp/cosme-products/" />
+</head>
+<body>
+<header class="site-head">
+  <div class="site-head-in">
+    <a class="brand" href="/" data-nav="top">無添加とオーガニックの読み方ガイド<small>MUTENKA &amp; ORGANIC LABEL GUIDE</small></a>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="メインナビゲーション">
+      <a href="/" data-nav="top">トップ</a>
+      <a href="/mutenka/" data-nav="mutenka"><span class="nav-short">無添加の疑問</span><span class="nav-full">無添加って本当に意味ない？意味ある？</span></a>
+      <a href="/organic/" data-nav="organic"><span class="nav-short">オーガニックの疑問</span><span class="nav-full">オーガニックって本当に体にいいの？</span></a>
+      <a href="/jas/" data-nav="jas"><span class="nav-short">有機JASの疑問</span><span class="nav-full">有機JASマークがないとオーガニックじゃないの？</span></a>
+      <a href="/chomiryo/" data-nav="chomiryo"><span class="nav-short">調味料の選び方</span><span class="nav-full">無添加の調味料ってどう選ぶ？</span></a>
+      <a href="/cosme/" data-nav="cosme"><span class="nav-short">コスメの疑問</span><span class="nav-full">オーガニックコスメって本当に肌に優しい？</span></a>
+      <a href="/products/" data-nav="products">商品ページ</a>
+      <a href="/cosme-products/" data-nav="cosme-products" aria-current="page">コスメ商品ページ</a>
+      <a href="/about/" data-nav="about">このサイトについて</a>
+      <a href="/privacy/" data-nav="privacy" class="only-mobile">プライバシーポリシー</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section data-page="cosme-products" class="active">
+  <div class="wrap-wide">
+    <div class="plain">
+      <p class="crumb"><a href="/" data-nav="top">トップ</a> ＞ コスメ商品ページ</p>
+      <p class="pr-note-top">このページのリンクを経由して商品を購入された場合、当サイトに報酬が支払われることがあります。</p>
+      <span class="tag" style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:14px">世間で人気のコスメ</span>
+      <h1>世間で人気のオーガニック・ナチュラルコスメ</h1>
+      <p class="prod-intro">実際に多くの方から支持されているオーガニック・ナチュラル系のコスメを、@cosmeのクチコミ件数や評価などの数字と一緒にご紹介します。</p>
+
+      <h2 class="prod-cat">スキンケア<span class="cat-en" aria-hidden="true">SKINCARE</span></h2>
+      <div class="prod-grid">
+          <div class="prod-card">
+            <span class="p-thumb"><img src="/assets/img-947bf2ac87b8.jpg" alt="N organic Basic バランシング ローション 100mLの商品画像" width="800" height="600" loading="lazy" /></span>
+            <div class="p-body">
+              <span class="prod-badge">化粧水</span>
+              <h3>N organic Basic バランシング ローション 100mL</h3>
+              <p class="prod-price">4,180円（税込）</p>
+              <p class="prod-price-note">価格は2026年11月25日に@cosme SHOPPINGで確認したものです</p>
+              <p class="prod-meta">在庫あり</p>
+              <p class="prod-meta"><span class="stars" aria-hidden="true">★</span> 評価 5.0 ／ クチコミ 802件</p>
+              <span class="btn-wrap"><a class="btn" href="https://click.linksynergy.com/link?id=fHs4M7DjlMc&amp;offerid=237914.140502154162719&amp;type=2&amp;murl=https%3A%2F%2Fwww.cosme.com%2Fproducts%2Fdetail.php%3Fproduct_id%3D340788" target="_blank" rel="noopener sponsored">＠cosme SHOPPINGで見る</a><img src="https://ad.linksynergy.com/fs-bin/show?id=fHs4M7DjlMc&bids=237914.140502154162719&type=2&subid=0" width="1" height="1" border="0" alt="" /></span>
+            </div>
+          </div>
+          <div class="prod-card">
+            <span class="p-thumb"><img src="/assets/img-8a462aeec32e.jpg" alt="N organic Basic バランシング エッセンスミルク 60mlの商品画像" width="800" height="600" loading="lazy" /></span>
+            <div class="p-body">
+              <span class="prod-badge">乳液</span>
+              <h3>N organic Basic バランシング エッセンスミルク 60ml</h3>
+              <p class="prod-price">6,380円（税込）</p>
+              <p class="prod-price-note">価格は2026年11月25日に@cosme SHOPPINGで確認したものです</p>
+              <p class="prod-meta">在庫あり</p>
+              <p class="prod-meta"><span class="stars" aria-hidden="true">★</span> 評価 5.3 ／ クチコミ 4,131件 <span style="font-size:11.5px;color:var(--gray-500)">（乳液売上ランキング1位）</span></p>
+              <span class="btn-wrap"><a class="btn" href="https://click.linksynergy.com/link?id=fHs4M7DjlMc&amp;offerid=237914.140502154162719&amp;type=2&amp;murl=https%3A%2F%2Fwww.cosme.com%2Fproducts%2Fdetail.php%3Fproduct_id%3D397658" target="_blank" rel="noopener sponsored">＠cosme SHOPPINGで見る</a><img src="https://ad.linksynergy.com/fs-bin/show?id=fHs4M7DjlMc&bids=237914.140502154162719&type=2&subid=0" width="1" height="1" border="0" alt="" /></span>
+            </div>
+          </div>
+          <div class="prod-card">
+            <span class="p-thumb"><img src="/assets/img-f20daa6c30f4.jpg" alt="N organic Vie ハリ フォーカス セラム 50mLの商品画像" width="800" height="600" loading="lazy" /></span>
+            <div class="p-body">
+              <span class="prod-badge">美容液</span>
+              <h3>N organic Vie ハリ フォーカス セラム 50mL</h3>
+              <p class="prod-price">8,800円（税込）</p>
+              <p class="prod-price-note">価格は2026年11月25日に@cosme SHOPPINGで確認したものです</p>
+              <p class="prod-meta">在庫残りわずか</p>
+              <p class="prod-meta"><span class="stars" aria-hidden="true">★</span> 評価 5.5 ／ クチコミ 1,814件 <span style="font-size:11.5px;color:var(--gray-500)">（美容液売上ランキング3位）</span></p>
+              <span class="btn-wrap"><a class="btn" href="https://click.linksynergy.com/link?id=fHs4M7DjlMc&amp;offerid=237914.140502154162719&amp;type=2&amp;murl=https%3A%2F%2Fwww.cosme.com%2Fproducts%2Fdetail.php%3Fproduct_id%3D421215" target="_blank" rel="noopener sponsored">＠cosme SHOPPINGで見る</a><img src="https://ad.linksynergy.com/fs-bin/show?id=fHs4M7DjlMc&bids=237914.140502154162719&type=2&subid=0" width="1" height="1" border="0" alt="" /></span>
+            </div>
+          </div>
+          <div class="prod-card">
+            <span class="p-thumb"><img src="/assets/img-1da2ff2f12bc.jpg" alt="N organic Basic スージング クレンジングジェル 170gの商品画像" width="800" height="600" loading="lazy" /></span>
+            <div class="p-body">
+              <span class="prod-badge">クレンジング</span>
+              <h3>N organic Basic スージング クレンジングジェル 170g</h3>
+              <p class="prod-price">3,850円（税込）</p>
+              <p class="prod-price-note">価格は2026年11月25日に@cosme SHOPPINGで確認したものです</p>
+              <p class="prod-meta">在庫あり</p>
+              <p class="prod-meta"><span class="stars" aria-hidden="true">★</span> 評価 5.1 ／ クチコミ 4,796件 <span style="font-size:11.5px;color:var(--gray-500)">（クレンジングジェル売上ランキング2位）</span></p>
+              <span class="btn-wrap"><a class="btn" href="https://click.linksynergy.com/link?id=fHs4M7DjlMc&amp;offerid=237914.140502154162719&amp;type=2&amp;murl=https%3A%2F%2Fwww.cosme.com%2Fproducts%2Fdetail.php%3Fproduct_id%3D358386" target="_blank" rel="noopener sponsored">＠cosme SHOPPINGで見る</a><img src="https://ad.linksynergy.com/fs-bin/show?id=fHs4M7DjlMc&bids=237914.140502154162719&type=2&subid=0" width="1" height="1" border="0" alt="" /></span>
+            </div>
+          </div>
+          <div class="prod-card">
+            <span class="p-thumb"><img src="/assets/img-7bc9dd841b0b.jpg" alt="F ORGANICS ディープモイスチャー ローション 150mLの商品画像" width="800" height="600" loading="lazy" /></span>
+            <div class="p-body">
+              <span class="prod-badge">化粧水</span>
+              <h3>F ORGANICS ディープモイスチャー ローション 150mL</h3>
+              <p class="prod-price">4,180円（税込）</p>
+              <p class="prod-price-note">価格は2026年11月25日に@cosme SHOPPINGで確認したものです</p>
+              <p class="prod-meta">在庫あり</p>
+              <p class="prod-meta"><span class="stars" aria-hidden="true">★</span> 評価 5.1 ／ クチコミ 217件</p>
+              <span class="btn-wrap"><a class="btn" href="https://click.linksynergy.com/link?id=fHs4M7DjlMc&amp;offerid=237914.140502154162719&amp;type=2&amp;murl=https%3A%2F%2Fwww.cosme.com%2Fproducts%2Fdetail.php%3Fproduct_id%3D327882" target="_blank" rel="noopener sponsored">＠cosme SHOPPINGで見る</a><img src="https://ad.linksynergy.com/fs-bin/show?id=fHs4M7DjlMc&bids=237914.140502154162719&type=2&subid=0" width="1" height="1" border="0" alt="" /></span>
+            </div>
+          </div>
+      </div>
+
+      <h2 class="prod-cat">ベースメイク<span class="cat-en" aria-hidden="true">BASE MAKEUP</span></h2>
+      <div class="prod-grid">
+          <div class="prod-card">
+            <span class="p-thumb"><img src="/assets/img-912ce7553463.jpg" alt="ヴァントルテ 美容液ミネラルリキッドファンデーション ハイライトベージュ 35gの商品画像" width="800" height="600" loading="lazy" /></span>
+            <div class="p-body">
+              <span class="prod-badge">ファンデーション</span>
+              <h3>ヴァントルテ 美容液ミネラルリキッドファンデーション SPF42 PA+++ ハイライトベージュ 35g</h3>
+              <p class="prod-price">3,850円（税込）</p>
+              <p class="prod-price-note">価格は2026年11月25日に@cosme SHOPPINGで確認したものです</p>
+              <p class="prod-meta">在庫残りわずか</p>
+              <p class="prod-meta"><span class="stars" aria-hidden="true">★</span> 評価 5.4 ／ クチコミ 53件</p>
+              <span class="btn-wrap"><a class="btn" href="https://click.linksynergy.com/link?id=fHs4M7DjlMc&amp;offerid=237914.140502154162719&amp;type=2&amp;murl=https%3A%2F%2Fwww.cosme.com%2Fproducts%2Fdetail.php%3Fproduct_id%3D190095" target="_blank" rel="noopener sponsored">＠cosme SHOPPINGで見る</a><img src="https://ad.linksynergy.com/fs-bin/show?id=fHs4M7DjlMc&bids=237914.140502154162719&type=2&subid=0" width="1" height="1" border="0" alt="" /></span>
+            </div>
+          </div>
+      </div>
+
+      <h2 class="prod-cat">ヘア・ボディ<span class="cat-en" aria-hidden="true">HAIR &amp; BODY</span></h2>
+      <div class="prod-grid">
+          <div class="prod-card">
+            <span class="p-thumb"><img src="/assets/img-0673eeb67bb2.jpg" alt="ジョンマスターオーガニック C&amp;Gシャンプー 236mLの商品画像" width="800" height="600" loading="lazy" /></span>
+            <div class="p-body">
+              <span class="prod-badge">シャンプー</span>
+              <h3>ジョンマスターオーガニック C&amp;Gシャンプー 本体 236mL シトラス&amp;ゼラニウム</h3>
+              <p class="prod-price">2,640円（税込）</p>
+              <p class="prod-price-note">価格は2026年11月25日に@cosme SHOPPINGで確認したものです</p>
+              <p class="prod-meta">在庫あり</p>
+              <p class="prod-meta"><span class="stars" aria-hidden="true">★</span> 評価 5.2 ／ クチコミ 18件</p>
+              <span class="btn-wrap"><a class="btn" href="https://click.linksynergy.com/link?id=fHs4M7DjlMc&amp;offerid=237914.140502154162719&amp;type=2&amp;murl=https%3A%2F%2Fwww.cosme.com%2Fproducts%2Fdetail.php%3Fproduct_id%3D354262" target="_blank" rel="noopener sponsored">＠cosme SHOPPINGで見る</a><img src="https://ad.linksynergy.com/fs-bin/show?id=fHs4M7DjlMc&bids=237914.140502154162719&type=2&subid=0" width="1" height="1" border="0" alt="" /></span>
+            </div>
+          </div>
+          <div class="prod-card">
+            <span class="p-thumb"><img src="/assets/img-97c60f836222.jpg" alt="ヴェレダ スキンフード 75mlの商品画像" width="800" height="600" loading="lazy" /></span>
+            <div class="p-body">
+              <span class="prod-badge">ボディクリーム</span>
+              <h3>ヴェレダ スキンフード 75ml</h3>
+              <p class="prod-price">2,970円（税込）</p>
+              <p class="prod-price-note">価格は2026年11月25日に@cosme SHOPPINGで確認したものです</p>
+              <p class="prod-meta">お取り寄せ（3～10日程度でお届け）</p>
+              <p class="prod-meta"><span class="stars" aria-hidden="true">★</span> 評価 5.6 ／ クチコミ 1,209件</p>
+              <span class="btn-wrap"><a class="btn" href="https://click.linksynergy.com/link?id=fHs4M7DjlMc&amp;offerid=237914.140502154162719&amp;type=2&amp;murl=https%3A%2F%2Fwww.cosme.com%2Fproducts%2Fdetail.php%3Fproduct_id%3D380529" target="_blank" rel="noopener sponsored">＠cosme SHOPPINGで見る</a><img src="https://ad.linksynergy.com/fs-bin/show?id=fHs4M7DjlMc&bids=237914.140502154162719&type=2&subid=0" width="1" height="1" border="0" alt="" /></span>
+            </div>
+          </div>
+      </div>
+
+      <div class="fleuron" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+
+      <div class="next-links">
+        <a class="btn ghost" href="/" data-nav="top">トップへ戻る</a>
+        <a class="btn" href="/about/" data-nav="about">このサイトについて</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap-wide">
+    <nav class="foot-nav" aria-label="フッターナビゲーション">
+      <a href="/" data-nav="top">トップ</a>
+      <a href="/mutenka/" data-nav="mutenka">無添加って本当に意味ない？意味ある？</a>
+      <a href="/organic/" data-nav="organic">オーガニックって本当に体にいいの？</a>
+      <a href="/jas/" data-nav="jas">有機JASマークがないとオーガニックじゃないの？</a>
+      <a href="/chomiryo/" data-nav="chomiryo">無添加の調味料ってどう選ぶ？</a>
+      <a href="/cosme/" data-nav="cosme">オーガニックコスメって本当に肌に優しい？</a>
+      <a href="/products/" data-nav="products">商品ページ</a>
+      <a href="/cosme-products/" data-nav="cosme-products">コスメ商品ページ</a>
+      <a href="/about/" data-nav="about">このサイトについて</a>
+      <a href="/privacy/" data-nav="privacy">プライバシーポリシー</a>
+    </nav>
+    <div class="ornament foot-ornament" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+    <p class="copy">© 2026 無添加とオーガニックの読み方ガイド</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var nav = document.getElementById("mainNav");
+  var burger = document.getElementById("burger");
+  if (nav && burger) {
+    burger.addEventListener("click", function(){
+      var open = nav.classList.toggle("open");
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ef5a0cdb48f14d5990c3ad2b32463903"}'></script>
+</body>
+</html>
