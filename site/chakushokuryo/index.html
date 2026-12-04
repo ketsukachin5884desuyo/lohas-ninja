@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>着色料って何が問題なの？｜無添加とオーガニックの読み方ガイド</title>
+<meta name="description" content="タール色素と天然の色素、カラメル色素の4つの種類、実際の摂取量。厚生労働省の調査データから確かめる記事です。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#FAF4E8;
+  --ink:#40342A;
+  --accent:#7C8A4E;
+  --accent-deep:#5C6B36;
+  --wood:#7A5A3E;
+  --honey:#C9902E;
+  --gray-900:#463829;
+  --gray-700:#6E5C48;
+  --gray-500:#9A866B;
+  --gray-300:#D8C9A8;
+  --gray-200:#E7DCC2;
+  --gray-100:#EFE6D2;
+  --card:#FFFDF6;
+  --line:#7A5A3E;
+  --latin:"EB Garamond","Shippori Mincho",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#211A12;
+    --ink:#F1E8D4;
+    --accent:#A9B878;
+    --accent-deep:#BECB96;
+    --wood:#C7A26E;
+    --honey:#DCA94E;
+    --gray-900:#E9DCC2;
+    --gray-700:#C8B99E;
+    --gray-500:#A08D6F;
+    --gray-300:#5A4A36;
+    --gray-200:#453829;
+    --gray-100:#2D2418;
+    --card:#2B2115;
+    --line:#C7A26E;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+  font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.mincho{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
+a{color:var(--ink)}
+img,svg{display:block;max-width:100%}
+button,[role="button"],summary{min-height:2.25rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.wrap-wide{max-width:1060px;margin:0 auto;padding:0 20px}
+
+/* ---------- header ---------- */
+.site-head{border-bottom:2px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:50}
+.site-head-in{max-width:1060px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:17px;letter-spacing:.02em;text-decoration:none;line-height:1.4;padding:10px 0}
+.brand small{display:block;font-family:var(--latin);font-weight:600;font-size:12.5px;color:var(--wood);letter-spacing:.3em;font-variant-caps:all-small-caps;margin-top:2px}
+.main-nav{display:flex;gap:4px}
+.main-nav a{text-decoration:none;font-size:13.5px;font-weight:500;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:2px}
+.main-nav a:hover{background:var(--gray-100)}
+.main-nav a[aria-current="page"]{color:var(--accent-deep);box-shadow:inset 0 -3px 0 var(--accent)}
+.burger{display:none;background:none;border:1.5px solid var(--line);border-radius:3px;width:44px;height:44px;cursor:pointer;padding:10px;flex:none}
+.burger span{display:block;height:2px;background:var(--ink);margin:5px 0}
+.nav-full{display:none}
+.main-nav a.only-mobile{display:none}
+@media (max-width:760px){
+  .burger{display:block}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:2px solid var(--line);flex-direction:column;padding:8px 16px 16px;box-shadow:0 14px 24px rgba(64,52,42,.14)}
+  .main-nav.open{display:flex}
+  .main-nav a{border-bottom:1px solid var(--gray-200);font-size:15px;line-height:1.6}
+  .main-nav a:last-child{border-bottom:none}
+  .main-nav a.only-mobile{display:inline-flex}
+  .nav-short{display:none}
+  .nav-full{display:inline}
+  .site-head-in{position:relative}
+}
+
+/* ---------- pages ---------- */
+[data-page]{display:none}
+[data-page].active{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){[data-page].active{animation:none} html{scroll-behavior:auto}}
+
+/* ---------- top ---------- */
+.hero{padding:56px 0 8px}
+.hero-en{font-family:var(--latin);font-style:italic;font-size:16.5px;font-weight:600;letter-spacing:.2em;font-variant-caps:small-caps;color:var(--wood);margin:0 0 14px}
+.hero .kicker{display:inline-block;background:var(--honey);color:#3A2A16;font-size:12px;font-weight:700;letter-spacing:.18em;padding:4px 12px;border-radius:2px}
+.hero h1{font-size:clamp(30px,6vw,44px);font-weight:800;line-height:1.45;margin:20px 0 16px;letter-spacing:.01em}
+.hero h1 .marker{background:linear-gradient(transparent 62%, rgba(201,144,46,.38) 62%)}
+.hero p.lead{font-size:16.5px;color:var(--gray-700);max-width:34em;margin:0 0 28px}
+.hero-fig{margin:8px 0 0;border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:150px 150px 3px 3px;overflow:hidden;background:var(--card)}
+.hero-fig img{width:100%;height:auto}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;max-width:400px;margin:38px auto 4px;color:var(--wood)}
+.ornament .fleuron-svg{width:118px;height:24px;flex:none}
+.fleuron{display:flex;justify-content:center;margin:40px auto 6px;color:var(--wood)}
+.fleuron .fleuron-svg{width:118px;height:24px}
+.section{padding:52px 0 8px}
+.section-head{position:relative;display:flex;align-items:baseline;gap:14px;border-bottom:4px double var(--line);padding-bottom:12px;margin-bottom:28px}
+.section-head::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.section-head h2{font-size:24px;font-weight:800;margin:0}
+.section-head .no{color:var(--honey);font-family:"Shippori Mincho",serif;font-weight:800;font-size:15px}
+.section-head .sec-en{margin-left:auto;font-family:var(--latin);font-size:14.5px;font-weight:600;letter-spacing:.28em;font-variant-caps:all-small-caps;color:var(--wood);white-space:nowrap}
+@media (max-width:640px){.section-head .sec-en{display:none}}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:640px){.cards{grid-template-columns:1fr}}
+.card{border:1.5px solid var(--line);border-radius:72px 72px 4px 4px;background:var(--card);text-decoration:none;display:flex;flex-direction:column;overflow:hidden;transition:transform .15s ease}
+.card:hover{transform:translateY(-3px)}
+.card .thumb{border-bottom:1px solid var(--gray-200);border-radius:70px 70px 0 0;overflow:hidden}
+.card .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.card .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:10px}
+.card h3{font-size:18.5px;font-weight:700;line-height:1.6;margin:0 0 8px}
+.card p{font-size:13.5px;color:var(--gray-700);line-height:1.8;margin:0}
+.card .more{margin-top:auto;padding-top:14px;font-size:13px;font-weight:700;color:var(--accent-deep)}
+.about-box{border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:2px;padding:26px 28px;background:var(--card)}
+.about-box h2{font-size:21px;margin:0 0 12px;font-weight:800}
+.about-box p{margin:0 0 10px;color:var(--gray-700);font-size:15px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 22px;background:var(--accent-deep);color:#FFFDF6;text-decoration:none;font-weight:700;font-size:14.5px;border-radius:3px;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+
+/* ---------- article ---------- */
+.article{padding:44px 0 10px}
+.crumb{font-size:12.5px;color:var(--gray-500);margin-bottom:22px}
+.crumb a{color:var(--gray-500)}
+.article .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:14px}
+.article h1{font-size:clamp(26px,5.4vw,36px);font-weight:800;line-height:1.55;margin:0 0 14px}
+.article .date{font-family:var(--latin),"Noto Sans JP",sans-serif;font-size:14px;letter-spacing:.04em;color:var(--gray-500);margin-bottom:26px}
+.article h2{position:relative;font-size:22px;font-weight:800;line-height:1.6;margin:46px 0 16px;padding:0 0 10px 2px;border-bottom:4px double var(--line)}
+.article h2::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.article p.dropcap::first-letter{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:800;font-size:3.15em;line-height:.82;float:left;padding:7px 10px 0 0;color:var(--wood)}
+.article h3{font-size:17.5px;font-weight:700;margin:32px 0 10px}
+.article p{margin:0 0 18px}
+.article ul,.article ol{margin:0 0 18px;padding-left:1.4em}
+.article li{margin-bottom:8px}
+figure.fig{margin:30px 0;border:1.5px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+figure.fig img{width:100%;height:auto}
+.point{border:1.5px solid var(--line);border-radius:4px;padding:20px 24px;margin:30px 0;background:var(--gray-100)}
+.point .pt{font-family:"Shippori Mincho",serif;font-weight:800;font-size:16px;margin:0 0 10px}
+.point .pt::before{content:"";display:inline-block;width:8px;height:8px;background:var(--honey);transform:rotate(45deg);margin-right:11px;vertical-align:2px}
+.point p,.point ul{margin-bottom:6px;font-size:15px}
+.summary{border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:2px;padding:24px 26px;margin:40px 0;background:var(--card)}
+.summary h2{border:none;padding:0;margin:0 0 14px;font-size:20px}
+.summary h2::after{display:none}
+.summary ul{margin:0;padding-left:1.3em}
+.summary li{margin-bottom:9px}
+.sources{margin:44px 0 6px;border-top:1px solid var(--gray-300);padding-top:20px}
+.sources h2{font-size:16px;border:none;padding:0;margin:0 0 12px}
+.sources h2::after{display:none}
+.sources ul{list-style:none;padding:0;margin:0}
+.sources li{font-size:13px;color:var(--gray-700);margin-bottom:10px;line-height:1.7;word-break:break-all}
+.sources a{color:var(--accent-deep)}
+.next-links{display:flex;flex-wrap:wrap;gap:12px;margin:36px 0 10px}
+.next-links.prev-next .btn{flex:1 1 260px;line-height:1.65;white-space:normal;text-align:left}
+@media (max-width:640px){.next-links.prev-next .btn{flex-basis:100%}}
+
+/* ---------- marker / tables / books ---------- */
+.article .marker{background:linear-gradient(transparent 62%, rgba(201,144,46,.38) 62%);padding:0 1px}
+.article table{width:100%;border-collapse:collapse;margin:6px 0 22px;font-size:14.5px;line-height:1.75;background:var(--card)}
+.article th,.article td{border:1px solid var(--gray-300);padding:10px 14px;text-align:left;vertical-align:top;font-weight:400}
+.article thead th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700;font-size:15px}
+.article tbody th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700}
+.point table{margin:2px 0 4px}
+.point thead th{background:var(--gray-200)}
+.books{margin:46px 0 8px}
+.books .book-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+@media (max-width:640px){.books .book-list{grid-template-columns:1fr}}
+.book-card{border:1.5px solid var(--line);border-radius:4px;background:var(--card);padding:18px;display:flex;gap:16px;height:100%}
+.book-card img{width:96px;height:auto;flex:none;align-self:flex-start;border:1px solid var(--gray-200)}
+.book-card .b-body{min-width:0;flex:1;display:flex;flex-direction:column}
+.book-card h3{font-size:15.5px;font-weight:700;margin:0 0 6px;line-height:1.6}
+.book-card p{font-size:13px;color:var(--gray-700);margin:0 0 5px;line-height:1.7}
+.book-card .b-stance{color:var(--accent-deep);font-weight:700}
+.book-card .b-price{font-size:15.5px;font-weight:700;color:var(--ink);margin:2px 0 12px}
+.book-card .btn{margin-top:auto;align-self:flex-start;min-height:40px;padding:8px 16px;font-size:13.5px}
+.books .aff-note{font-size:12px;color:var(--gray-500);margin:14px 0 0;text-align:right}
+
+/* ---------- products ---------- */
+.pr-note-top{font-size:12px;color:var(--gray-500);margin:0 0 18px}
+.prod-intro{font-size:15.5px;color:var(--gray-700);max-width:38em;margin:0 0 8px}
+.prod-cat{position:relative;font-size:21px;font-weight:800;line-height:1.6;margin:44px 0 20px;padding:0 0 10px 2px;border-bottom:4px double var(--line)}
+.prod-cat::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.prod-cat .cat-en{margin-left:12px;font-family:var(--latin);font-size:13.5px;font-weight:600;letter-spacing:.24em;font-variant-caps:all-small-caps;color:var(--wood)}
+.prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:640px){.prod-grid{grid-template-columns:1fr}}
+.prod-card{border:1.5px solid var(--line);border-radius:4px;background:var(--card);overflow:hidden;display:flex;flex-direction:column;height:100%}
+.prod-card .p-thumb{display:block;border-bottom:1px solid var(--gray-200);overflow:hidden;background:#fff}
+.prod-card .p-thumb img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.prod-card .p-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.prod-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:10px;align-self:flex-start}
+.prod-card h3{font-size:16.5px;font-weight:700;line-height:1.65;margin:0 0 10px}
+.prod-price{font-size:21px;font-weight:700;color:var(--ink);margin:0;line-height:1.5}
+.prod-price .from{font-size:14px;font-weight:500;color:var(--gray-700)}
+.prod-price-note{font-size:11.5px;color:var(--gray-500);margin:2px 0 10px;line-height:1.6}
+.prod-meta{font-size:13.5px;color:var(--gray-700);margin:0 0 5px;line-height:1.7}
+.prod-meta .stars{color:var(--honey);letter-spacing:.08em}
+.prod-card .btn{margin-top:auto;align-self:flex-start}
+.prod-card .btn-wrap{display:block;margin-top:auto;padding-top:14px}
+.pr-note-full{font-size:12.5px;color:var(--gray-500);border-top:1px solid var(--gray-300);margin:48px 0 0;padding-top:18px;line-height:1.8}
+
+/* ---------- plain pages ---------- */
+.plain{padding:44px 0 10px}
+.plain h1{font-size:clamp(25px,5vw,32px);font-weight:800;margin:0 0 8px;line-height:1.5}
+.plain h2{position:relative;font-size:19px;font-weight:800;margin:36px 0 12px;padding:0 0 9px 2px;border-bottom:4px double var(--line)}
+.plain h2::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.plain p{margin:0 0 16px}
+.plain ul{margin:0 0 16px;padding-left:1.4em}
+.plain li{margin-bottom:7px}
+
+/* ---------- footer ---------- */
+footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:20px}
+.foot-nav a{text-decoration:none;font-size:13.5px;padding:8px 2px;min-height:36px;display:inline-flex;align-items:center}
+.foot-nav a:hover{color:var(--accent-deep)}
+.copy{font-family:var(--latin),"Noto Sans JP",sans-serif;font-size:13.5px;letter-spacing:.05em;color:var(--gray-500)}
+.foot-ornament{margin:0 auto 22px}
+</style>
+
+<link rel="canonical" href="https://organic.aikotoba.jp/chakushokuryo/" />
+<meta property="og:title" content="着色料って何が問題なの？｜無添加とオーガニックの読み方ガイド" />
+<meta property="og:description" content="タール色素と天然の色素、カラメル色素の4つの種類、実際の摂取量。厚生労働省の調査データから確かめる記事です。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://organic.aikotoba.jp/chakushokuryo/" />
+</head>
+<body>
+<header class="site-head">
+  <div class="site-head-in">
+    <a class="brand" href="/" data-nav="top">無添加とオーガニックの読み方ガイド<small>MUTENKA &amp; ORGANIC LABEL GUIDE</small></a>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="メインナビゲーション">
+      <a href="/" data-nav="top">トップ</a>
+      <a href="/mutenka/" data-nav="mutenka"><span class="nav-short">無添加の疑問</span><span class="nav-full">無添加って本当に意味ない？意味ある？</span></a>
+      <a href="/organic/" data-nav="organic"><span class="nav-short">オーガニックの疑問</span><span class="nav-full">オーガニックって本当に体にいいの？</span></a>
+      <a href="/jas/" data-nav="jas"><span class="nav-short">有機JASの疑問</span><span class="nav-full">有機JASマークがないとオーガニックじゃないの？</span></a>
+      <a href="/chomiryo/" data-nav="chomiryo"><span class="nav-short">調味料の選び方</span><span class="nav-full">無添加の調味料ってどう選ぶ？</span></a>
+      <a href="/cosme/" data-nav="cosme"><span class="nav-short">コスメの疑問</span><span class="nav-full">オーガニックコスメって本当に肌に優しい？</span></a>
+      <a href="/hozonyo/" data-nav="hozonyo"><span class="nav-short">保存料の疑問</span><span class="nav-full">保存料は本当に体に悪い？</span></a>
+      <a href="/slash/" data-nav="slash"><span class="nav-short">原材料表示の読み方</span><span class="nav-full">原材料表示の「／」から後ろを読む</span></a>
+      <a href="/chakushokuryo/" data-nav="chakushokuryo" aria-current="page"><span class="nav-short">着色料の疑問</span><span class="nav-full">着色料って何が問題なの？</span></a>
+      <a href="/products/" data-nav="products">商品ページ</a>
+      <a href="/cosme-products/" data-nav="cosme-products">コスメ商品ページ</a>
+      <a href="/about/" data-nav="about">このサイトについて</a>
+      <a href="/privacy/" data-nav="privacy" class="only-mobile">プライバシーポリシー</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section data-page="chakushokuryo" class="active">
+  <div class="wrap">
+    <article class="article">
+      <p class="crumb"><a href="/" data-nav="top">トップ</a> ＞ 着色料って何が問題なの？</p>
+      <span class="tag">着色料の表示</span>
+      <h1>着色料って何が問題なの？</h1>
+      <p class="date">公開：2026年12月 ／ 資料確認：2026年12月時点</p>
+
+      <h2>どっちだろう？</h2>
+      <p class="dropcap">「着色料不使用」と書かれたお菓子は、なんとなく体に優しそうに見えます。でも、色をつける添加物にはどんな種類があって、私たちはどれくらい食べているのか。<span class="marker">厚生労働省の調査データと、欧州と米国の評価から確認します</span>。</p>
+
+      <figure class="fig">
+        <img src="/assets/img-43f407813dff.webp" alt="ヨーロッパの市場の木の箱に並ぶ、色とりどりの香辛料や野菜の写真" width="1920" height="1280" />
+      </figure>
+
+      <h2>着色料は2種類に分かれる――指定添加物と既存添加物</h2>
+      <ul>
+        <li>日本で食品に使える着色料は、「指定添加物」と「既存添加物」に分かれます。指定添加物は、国が一つひとつ安全性を評価して指定したものです。タール色素と呼ばれる合成着色料12品目（食用赤色2号・3号・40号・102号・104号・105号・106号、食用黄色4号・5号、食用緑色3号、食用青色1号・2号）がここに入ります。</li>
+        <li>既存添加物は、平成7年の法改正の前から日本で使われていたもので、既存添加物名簿に載っているものです。カラメル色素、クチナシ色素、ウコン色素、アナトー色素、コチニール色素、ベニコウジ色素（紅麹色素）など、天然のものから得られる色素の多くがここに入ります。</li>
+        <li>ただし、この分け方は制度上の区別です。「天然由来だから安全」「合成だから危険」という優劣を示すものではありません。既存添加物も安全性の確認の対象になっており、カラメル色素のように副生成物の議論があるものもあります。</li>
+        <li>色をつける理由は、見た目を整えるためです。原料の色のばらつきをならしたり、加工で失われた色を補ったりします。食品ごとに使える着色料と上限（使用基準）が決められており、しょうゆや食肉、鮮魚介類など、生鮮食品の鮮度を偽装しかねない食品への使用は禁止されています。</li>
+      </ul>
+
+      <h2>表示の読み方――「着色料（○○）」と書かれる</h2>
+      <ul>
+        <li>着色料は、用途名併記が必要な8種類の用途の一つです。表示は「用途名（物質名）」の形で、「着色料（カラメル色素）」「着色料（黄色5号）」のように書かれます。</li>
+        <li>物質名に「色」の文字を含む場合は、用途名を省略できます。「赤色102号」だけ書かれている場合も、着色料だということです。</li>
+        <li>着色料は、香料と同じく、キャリーオーバー（表示の免除）にはなりません。色としての効果が目に見えるからです。原材料に含まれる着色料が、最終的な食品にも色として残る場合は、表示が必要です。</li>
+      </ul>
+      <p>表示の例は読み方のイメージです。特定の商品の表示ではありません。</p>
+
+      <h2>日本人は実際、どれくらい摂っているのか</h2>
+      <p>厚生労働省は、スーパーなどで売られている食品を実際に買って分析し、平均的な食事量を掛けて摂取量を推計する「マーケットバスケット方式」の調査を続けています。着色料を対象とした直近の調査は、20歳以上を対象とした令和2年度調査です。</p>
+      <table>
+        <thead><tr><th scope="col">物質</th><th scope="col">推定一日摂取量（20歳以上）</th><th scope="col">ADI</th><th scope="col">対ADI比</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">食用黄色4号</th><td>0.036 mg/人/日</td><td>0-10 mg/kg体重/日</td><td>0.01%</td></tr>
+          <tr><th scope="row">食用赤色102号</th><td>0.004 mg/人/日</td><td>0-4 mg/kg体重/日</td><td>0.00%</td></tr>
+          <tr><th scope="row">食用赤色3号</th><td>0.001 mg/人/日</td><td>0-0.1 mg/kg体重/日</td><td>0.02%</td></tr>
+          <tr><th scope="row">ノルビキシン</th><td>0.004 mg/人/日</td><td>0-0.6 mg/kg体重/日</td><td>0.01%</td></tr>
+          <tr><th scope="row">カンタキサンチン</th><td>0.0005 mg/人/日</td><td>0.025 mg/kg体重/日</td><td>0.03%</td></tr>
+          <tr><th scope="row">食用青色1号</th><td>0.001 mg/人/日</td><td>0-6 mg/kg体重/日</td><td>0.00%</td></tr>
+          <tr><th scope="row">食用黄色5号</th><td>0.001 mg/人/日</td><td>0-4 mg/kg体重/日</td><td>0.00%</td></tr>
+          <tr><th scope="row">ビキシン</th><td>0.0004 mg/人/日</td><td>0-12 mg/kg体重/日</td><td>0.00%</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li>対ADI比が最も高かった着色料は、カンタキサンチンの0.03%でした。調査では「いずれもADIを大きく下回っており、安全性上、特段の問題はないと考えられた」とまとめられています。</li>
+        <li>年齢層別では、1～6歳の対ADI比が最も高く、カンタキサンチン0.07%、食用赤色3号0.06%でした。どの年齢層でもADIを大きく下回っています。</li>
+        <li>ADIは、動物試験の無毒性量に安全係数100をかけて決められる「毎日一生涯取り続けても健康への悪影響がないと推定される量」で、物質ごとに違います。</li>
+        <li>この調査は平均的な食事量を基にした推計です。特定の食品をたくさん食べる人の摂取量を直接示すものではありません。</li>
+      </ul>
+
+      <h2>カラメル色素は1種類ではない</h2>
+      <ul>
+        <li>カラメル色素は、作り方で4つのクラスに分かれます。カラメルⅠは糖類を熱処理したもの、カラメルⅡは亜硫酸化合物を加えたもの、カラメルⅢはアンモニウム化合物を加えたもの、カラメルⅣは亜硫酸化合物とアンモニウム化合物の両方を加えたものです。</li>
+        <li>アンモニウム化合物を使うカラメルⅢ・Ⅳでは、副生成物として4-メチルイミダゾール（4-MEI）が生じることがあります。表示は「着色料（カラメル色素）」と書かれるだけで、どのクラスかは表示からは分かりません。</li>
+        <li>欧州食品安全機関（EFSA）は2011年の再評価で、カラメル色素に遺伝毒性や発がん性はなく、生殖や子どもの発育への有害影響の証拠もないと結論しました。4つのカラメル色素にグループADI 300 mg/kg体重/日を設定しています。ただしカラメルⅢ（E150c）だけは、その成分THIの免疫系への影響の不確実性を考慮して、より厳しいADI 100 mg/kg体重/日としました。</li>
+        <li>4-MEIについては、カラメル色素を含む食品からの最大暴露量は懸念とならないと結論しています。EFSAは2012年に摂取量の再評価も行い、実際の使用量ではほとんどの場合でADIを下回るとしました。ただしカラメルⅢについては、摂取量の多い幼児と成人でADIを超える可能性があるとしています。</li>
+        <li>4-MEIの評価は、機関によって進め方が違います。米国カリフォルニア州は発がん性物質リストに載せ、生涯リスク10万分の1に相当する量を29 μg/日としています。一方EFSAは4-MEIに遺伝毒性はないとして、動物試験の無毒性量を80 mg/kg体重/日とみなしています。同じ物質でも、評価の前提が違えば導かれる数字は大きく変わります。</li>
+      </ul>
+
+      <h2>赤色3号をめぐる日米の違い</h2>
+      <ul>
+        <li>米国食品医薬品局（FDA）は2025年1月15日、食品および内服薬における赤色3号（FD&amp;C Red No. 3、エリスロシン）の使用許可を取り消しました。製造業者が製品の組成を変更する期限は、食品が2027年1月15日、内服薬が2028年1月18日です。</li>
+        <li>取り消しの根拠は、多量の赤色3号に暴露された雄ラットで甲状腺腫瘍が認められた研究です。ただしFDAは、その発がんの仕組みはラット特有のホルモンメカニズムによるものでヒトでは起こらず、ヒトでの暴露レベルは発がんを引き起こすレベルよりはるかに低いと明記しています。「食品や内服薬における赤色3号の使用によりヒトがリスクにさらされるという主張は、入手可能な科学的情報によって裏付けられていない」とも述べています。</li>
+        <li>つまり、取り消しはヒトへの健康リスクが認められたためではなく、ヒトまたは動物にがんを誘発すると判明した添加物は認可できないとするデラニー条項という法律の適用によるものです。判断の根拠が、安全性の評価そのものとは別にある例です。</li>
+        <li>日本では赤色3号は引き続き使用できます。ADIは0-0.1 mg/kg体重/日（JECFA）で、令和2年度調査の推定一日摂取量は0.001 mg/人/日、対ADI比0.02%でした。</li>
+      </ul>
+
+      <h2>「着色料不使用」と書いてあっても、読むところは同じ</h2>
+      <ul>
+        <li>消費者庁は2022年、「食品添加物の不使用表示に関するガイドライン」を公表しました。「着色料不使用なので安全です」のように、不使用を健康・安全と結び付ける表示は、実際のものより優良であると誤認させるおそれがあるとされています（類型6）。</li>
+        <li>「天然着色料使用」という表示も、同じように読む必要があります。「天然」という言葉自体に、食品表示基準上の定義はありません。天然由来の色素も、既存添加物として安全性の確認の対象になっています。</li>
+        <li>見るポイントは3つです。何が不使用なのか対象が書かれているか。「安全」「体に良い」と結び付けられていないか。表示されている物質名から、指定添加物か既存添加物かを確認できるかです。</li>
+        <li><span class="marker">「着色料不使用」は、その食品に着色料が入っていないという事実の表示であって、安全性や健康への良さを示す表示ではありません</span>。</li>
+      </ul>
+
+      <div class="summary">
+        <h2>分かったこと</h2>
+        <ul>
+          <li>着色料は「指定添加物」と「既存添加物」に分かれ、タール色素12品目は指定添加物、カラメル色素やクチナシ色素など天然由来の多くは既存添加物です。この分け方は制度上の区別で、安全性の優劣を示すものではありません。</li>
+          <li>表示は「着色料（○○）」の形で書かれます。物質名に「色」を含む場合は用途名を省略でき、「赤色102号」だけの表示もあります。着色料はキャリーオーバーにはならず、色として残る場合は表示が必要です。</li>
+          <li>厚生労働省の令和2年度調査（20歳以上）では、着色料の推定一日摂取量はいずれもADIを大きく下回り、対ADI比が最も高かったのはカンタキサンチンの0.03%でした。1～6歳でも最高0.07%でした。</li>
+          <li>カラメル色素は作り方で4クラスに分かれ、アンモニウム化合物を使うⅢ・Ⅳでは4-MEIが生じます。EFSAは2011年に遺伝毒性・発がん性なしと結論し、グループADI 300 mg/kg体重/日（カラメルⅢだけ100）を設定しました。</li>
+          <li>米国FDAは2025年1月、デラニー条項に基づき赤色3号の使用許可を取り消しました。ただしFDA自身、ヒトへの健康リスクは裏付けられていないと明記しています。日本では引き続き使用でき、摂取量はADIの0.02%でした。</li>
+          <li>「着色料不使用」は、着色料が入っていないという事実の表示であって、安全性や健康への良さを示すものではありません。</li>
+        </ul>
+      </div>
+
+      <div class="sources">
+        <h2>出典</h2>
+        <ol>
+          <li>厚生労働省「令和2年度マーケットバスケット方式による保存料及び着色料の摂取量調査の結果について」（2021年）<br><a href="https://www.mhlw.go.jp/content/000872729.pdf" target="_blank" rel="noopener">https://www.mhlw.go.jp/content/000872729.pdf</a></li>
+          <li>厚生労働省「既存添加物名簿」（平成8年厚生省告示第120号）<br><a href="https://www.mhlw.go.jp/web/t_doc?dataId=78332210&dataType=0&pageNo=1" target="_blank" rel="noopener">https://www.mhlw.go.jp/web/t_doc?dataId=78332210&amp;dataType=0&amp;pageNo=1</a></li>
+          <li>消費者庁「食品添加物表示に関するマメ知識」（2021年版）<br><a href="https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/food_additive/assets/food_labeling_cms204_210408_01.pdf" target="_blank" rel="noopener">https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/food_additive/assets/food_labeling_cms204_210408_01.pdf</a></li>
+          <li>札幌市「添加物（一般用加工食品）」<br><a href="https://www.city.sapporo.jp/s047/107440.html" target="_blank" rel="noopener">https://www.city.sapporo.jp/s047/107440.html</a></li>
+          <li>EFSA「Scientific Opinion on the re-evaluation of caramel colours (E 150 a,b,c,d) as food additives」EFSA Journal 2011;9(3):2004<br><a href="https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2004" target="_blank" rel="noopener">https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2004</a></li>
+          <li>EFSA「Caramel colours: consumer exposure lower than previously estimated」（2012年12月19日）<br><a href="https://www.efsa.europa.eu/en/press/news/121219" target="_blank" rel="noopener">https://www.efsa.europa.eu/en/press/news/121219</a></li>
+          <li>FDA「FDA to Revoke Authorization for the Use of Red No. 3 in Food and Ingested Drugs」（2025年1月15日）<br><a href="https://www.fda.gov/food/hfp-constituent-updates/fda-revoke-authorization-use-red-no3-food-and-ingested-drugs" target="_blank" rel="noopener">https://www.fda.gov/food/hfp-constituent-updates/fda-revoke-authorization-use-red-no3-food-and-ingested-drugs</a></li>
+          <li>国立医薬品食品衛生研究所「食品安全情報（化学物質）No. 2/2025」（2025年1月22日）<br><a href="https://www.nihs.go.jp/dsi/food-info/foodinfonews/2025/foodinfo202502c.pdf" target="_blank" rel="noopener">https://www.nihs.go.jp/dsi/food-info/foodinfonews/2025/foodinfo202502c.pdf</a></li>
+          <li>消費者庁「食品添加物の不使用表示に関するガイドライン」本文（2022年）<br><a href="https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/food_labeling_cms204_20220225_04.pdf" target="_blank" rel="noopener">https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/food_labeling_cms204_20220225_04.pdf</a></li>
+          <li>食品安全委員会 講演資料「食品添加物の安全性について」（2012年）<br><a href="https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20120822ik1&fileId=112" target="_blank" rel="noopener">https://www.fsc.go.jp/fsciis/attachedFile/download?retrievalId=kai20120822ik1&amp;fileId=112</a></li>
+          <li>広島県「食品表示について」<br><a href="https://www.pref.hiroshima.lg.jp/soshiki/169/shokuhinhyouji.html" target="_blank" rel="noopener">https://www.pref.hiroshima.lg.jp/soshiki/169/shokuhinhyouji.html</a></li>
+        </ol>
+      </div>
+
+      <div class="fleuron" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+
+      <p>着色料を使っていない食品を含め、世間で人気のオーガニック・無添加食品を、レビュー件数や評価などの数字と一緒にまとめた商品ページも用意しています。</p>
+      <p><a class="btn" href="/products/" data-nav="products">商品ページを見る</a></p>
+
+      <div class="books">
+        <h2>もっと詳しく知りたい方へ</h2>
+        <p>着色料と食品添加物というテーマを、もっと深く知りたい方へ。立場の違う本を並べています。読んだうえで、ご自身で判断してみてください。</p>
+        <div class="book-list">
+          <div class="book-card">
+            <img src="https://shop.r10s.jp/book/cabinet/5450/9784828425450.jpg" alt="『食品の裏と表―食品添加物のこわい話』小藪浩二郎の表紙" width="434" height="640" loading="lazy" />
+            <div class="b-body">
+              <h3>食品の裏と表―食品添加物のこわい話</h3>
+              <p>小藪浩二郎／ビジネス社</p>
+              <p class="b-stance">立場：食品添加物に警戒・批判的</p>
+              <p class="b-price">1,540円（税込）</p>
+              <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17559416%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F17559416%2F" target="_blank" rel="noopener sponsored">楽天ブックスで見る</a>
+            </div>
+          </div>
+          <div class="book-card">
+            <img src="https://shop.r10s.jp/book/cabinet/5054/9784804115054_1_12.jpg" alt="『よくわかる食品添加物 食生活とのかかわり、安全性、有用性、特徴と利用方法』日本食品添加物協会編・西島基弘監修の表紙" width="434" height="640" loading="lazy" />
+            <div class="b-body">
+              <h3>よくわかる食品添加物 食生活とのかかわり、安全性、有用性、特徴と利用方法</h3>
+              <p>日本食品添加物協会編・西島基弘監修／第一出版</p>
+              <p class="b-stance">立場：業界団体編・安全性と有用性の解説</p>
+              <p class="b-price">3,630円（税込）</p>
+              <p class="prod-price-note">メーカー取り寄せ（通常6〜16日程度で発送）</p>
+              <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18291667%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F18291667%2F" target="_blank" rel="noopener sponsored">楽天ブックスで見る</a>
+            </div>
+          </div>
+        </div>
+        <p class="aff-note">※書籍のリンクはアフィリエイトリンクを含みます。価格は2026年12月5日に楽天ブックスで確認したものです。</p>
+      </div>
+
+      <nav class="next-links prev-next" aria-label="前後の記事">
+        <a class="btn ghost" href="/slash/" data-nav="slash">← 前の記事：原材料表示の「／」から後ろを読む</a>
+        <a class="btn" href="/products/" data-nav="products">次の記事：世間で人気のオーガニック・無添加食品 →</a>
+      </nav>
+    </article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap-wide">
+    <nav class="foot-nav" aria-label="フッターナビゲーション">
+      <a href="/" data-nav="top">トップ</a>
+      <a href="/mutenka/" data-nav="mutenka">無添加って本当に意味ない？意味ある？</a>
+      <a href="/organic/" data-nav="organic">オーガニックって本当に体にいいの？</a>
+      <a href="/jas/" data-nav="jas">有機JASマークがないとオーガニックじゃないの？</a>
+      <a href="/chomiryo/" data-nav="chomiryo">無添加の調味料ってどう選ぶ？</a>
+      <a href="/cosme/" data-nav="cosme">オーガニックコスメって本当に肌に優しい？</a>
+      <a href="/hozonyo/" data-nav="hozonyo">保存料は本当に体に悪い？</a>
+      <a href="/slash/" data-nav="slash">原材料表示の「／」から後ろを読む</a>
+      <a href="/products/" data-nav="products">商品ページ</a>
+      <a href="/cosme-products/" data-nav="cosme-products">コスメ商品ページ</a>
+      <a href="/about/" data-nav="about">このサイトについて</a>
+      <a href="/privacy/" data-nav="privacy">プライバシーポリシー</a>
+    </nav>
+    <div class="ornament foot-ornament" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+    <p class="copy">© 2026 無添加とオーガニックの読み方ガイド</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var nav = document.getElementById("mainNav");
+  var burger = document.getElementById("burger");
+  if (nav && burger) {
+    burger.addEventListener("click", function(){
+      var open = nav.classList.toggle("open");
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ef5a0cdb48f14d5990c3ad2b32463903"}'></script>
+</body>
+</html>
