@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>本みりんと、みりん風調味料はどう違う？｜無添加とオーガニックの読み方ガイド</title>
+<meta name="description" content="本みりん・発酵調味料（みりんタイプ）・みりん風調味料の3種類の違いを、アルコール分・食塩・原材料と酒税法上の扱いから確かめる記事です。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#FAF4E8;
+  --ink:#40342A;
+  --accent:#7C8A4E;
+  --accent-deep:#5C6B36;
+  --wood:#7A5A3E;
+  --honey:#C9902E;
+  --gray-900:#463829;
+  --gray-700:#6E5C48;
+  --gray-500:#9A866B;
+  --gray-300:#D8C9A8;
+  --gray-200:#E7DCC2;
+  --gray-100:#EFE6D2;
+  --card:#FFFDF6;
+  --line:#7A5A3E;
+  --latin:"EB Garamond","Shippori Mincho",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#211A12;
+    --ink:#F1E8D4;
+    --accent:#A9B878;
+    --accent-deep:#BECB96;
+    --wood:#C7A26E;
+    --honey:#DCA94E;
+    --gray-900:#E9DCC2;
+    --gray-700:#C8B99E;
+    --gray-500:#A08D6F;
+    --gray-300:#5A4A36;
+    --gray-200:#453829;
+    --gray-100:#2D2418;
+    --card:#2B2115;
+    --line:#C7A26E;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+  font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.mincho{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
+a{color:var(--ink)}
+img,svg{display:block;max-width:100%}
+button,[role="button"],summary{min-height:2.25rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.wrap-wide{max-width:1060px;margin:0 auto;padding:0 20px}
+
+/* ---------- header ---------- */
+.site-head{border-bottom:2px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:50}
+.site-head-in{max-width:1060px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{font-family:"Shippori Mincho",serif;font-weight:800;font-size:17px;letter-spacing:.02em;text-decoration:none;line-height:1.4;padding:10px 0}
+.brand small{display:block;font-family:var(--latin);font-weight:600;font-size:12.5px;color:var(--wood);letter-spacing:.3em;font-variant-caps:all-small-caps;margin-top:2px}
+.main-nav{display:flex;gap:4px}
+.main-nav a{text-decoration:none;font-size:13.5px;font-weight:500;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:2px}
+.main-nav a:hover{background:var(--gray-100)}
+.main-nav a[aria-current="page"]{color:var(--accent-deep);box-shadow:inset 0 -3px 0 var(--accent)}
+.burger{display:none;background:none;border:1.5px solid var(--line);border-radius:3px;width:44px;height:44px;cursor:pointer;padding:10px;flex:none}
+.burger span{display:block;height:2px;background:var(--ink);margin:5px 0}
+.nav-full{display:none}
+.main-nav a.only-mobile{display:none}
+@media (max-width:760px){
+  .burger{display:block}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:2px solid var(--line);flex-direction:column;padding:8px 16px 16px;box-shadow:0 14px 24px rgba(64,52,42,.14)}
+  .main-nav.open{display:flex}
+  .main-nav a{border-bottom:1px solid var(--gray-200);font-size:15px;line-height:1.6}
+  .main-nav a:last-child{border-bottom:none}
+  .main-nav a.only-mobile{display:inline-flex}
+  .nav-short{display:none}
+  .nav-full{display:inline}
+  .site-head-in{position:relative}
+}
+
+/* ---------- pages ---------- */
+[data-page]{display:none}
+[data-page].active{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){[data-page].active{animation:none} html{scroll-behavior:auto}}
+
+/* ---------- top ---------- */
+.hero{padding:56px 0 8px}
+.hero-en{font-family:var(--latin);font-style:italic;font-size:16.5px;font-weight:600;letter-spacing:.2em;font-variant-caps:small-caps;color:var(--wood);margin:0 0 14px}
+.hero .kicker{display:inline-block;background:var(--honey);color:#3A2A16;font-size:12px;font-weight:700;letter-spacing:.18em;padding:4px 12px;border-radius:2px}
+.hero h1{font-size:clamp(30px,6vw,44px);font-weight:800;line-height:1.45;margin:20px 0 16px;letter-spacing:.01em}
+.hero h1 .marker{background:linear-gradient(transparent 62%, rgba(201,144,46,.38) 62%)}
+.hero p.lead{font-size:16.5px;color:var(--gray-700);max-width:34em;margin:0 0 28px}
+.hero-fig{margin:8px 0 0;border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:150px 150px 3px 3px;overflow:hidden;background:var(--card)}
+.hero-fig img{width:100%;height:auto}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;max-width:400px;margin:38px auto 4px;color:var(--wood)}
+.ornament .fleuron-svg{width:118px;height:24px;flex:none}
+.fleuron{display:flex;justify-content:center;margin:40px auto 6px;color:var(--wood)}
+.fleuron .fleuron-svg{width:118px;height:24px}
+.section{padding:52px 0 8px}
+.section-head{position:relative;display:flex;align-items:baseline;gap:14px;border-bottom:4px double var(--line);padding-bottom:12px;margin-bottom:28px}
+.section-head::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.section-head h2{font-size:24px;font-weight:800;margin:0}
+.section-head .no{color:var(--honey);font-family:"Shippori Mincho",serif;font-weight:800;font-size:15px}
+.section-head .sec-en{margin-left:auto;font-family:var(--latin);font-size:14.5px;font-weight:600;letter-spacing:.28em;font-variant-caps:all-small-caps;color:var(--wood);white-space:nowrap}
+@media (max-width:640px){.section-head .sec-en{display:none}}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:640px){.cards{grid-template-columns:1fr}}
+.card{border:1.5px solid var(--line);border-radius:72px 72px 4px 4px;background:var(--card);text-decoration:none;display:flex;flex-direction:column;overflow:hidden;transition:transform .15s ease}
+.card:hover{transform:translateY(-3px)}
+.card .thumb{border-bottom:1px solid var(--gray-200);border-radius:70px 70px 0 0;overflow:hidden}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card .body{padding:16px 20px 18px;flex:1;display:flex;flex-direction:column}
+.card .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:10px}
+.card h3{font-size:18.5px;font-weight:700;line-height:1.6;margin:0 0 6px}
+.card p{font-size:13.5px;color:var(--gray-700);line-height:1.8;margin:0}
+.card .more{margin-top:6px;font-size:13px;font-weight:700;color:var(--accent-deep)}
+.card .card-date{display:block;margin-top:auto;padding-top:12px;font-size:12px;letter-spacing:.04em;color:var(--gray-500)}
+.about-box{border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:2px;padding:26px 28px;background:var(--card)}
+.about-box h2{font-size:21px;margin:0 0 12px;font-weight:800}
+.about-box p{margin:0 0 10px;color:var(--gray-700);font-size:15px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 22px;background:var(--accent-deep);color:#FFFDF6;text-decoration:none;font-weight:700;font-size:14.5px;border-radius:3px;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+
+/* ---------- article ---------- */
+.article{padding:44px 0 10px}
+.crumb{font-size:12.5px;color:var(--gray-500);margin-bottom:22px}
+.crumb a{color:var(--gray-500)}
+.article .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:14px}
+.article h1{font-size:clamp(26px,5.4vw,36px);font-weight:800;line-height:1.55;margin:0 0 14px}
+.article .date{font-family:var(--latin),"Noto Sans JP",sans-serif;font-size:14px;letter-spacing:.04em;color:var(--gray-500);margin-bottom:26px}
+.article h2{position:relative;font-size:22px;font-weight:800;line-height:1.6;margin:46px 0 16px;padding:0 0 10px 2px;border-bottom:4px double var(--line)}
+.article h2::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.article p.dropcap::first-letter{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:800;font-size:3.15em;line-height:.82;float:left;padding:7px 10px 0 0;color:var(--wood)}
+.article h3{font-size:17.5px;font-weight:700;margin:32px 0 10px}
+.article p{margin:0 0 18px}
+.article ul,.article ol{margin:0 0 18px;padding-left:1.4em}
+.article li{margin-bottom:8px}
+figure.fig{margin:30px 0;border:1.5px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+figure.fig img{width:100%;height:auto}
+.point{border:1.5px solid var(--line);border-radius:4px;padding:20px 24px;margin:30px 0;background:var(--gray-100)}
+.point .pt{font-family:"Shippori Mincho",serif;font-weight:800;font-size:16px;margin:0 0 10px}
+.point .pt::before{content:"";display:inline-block;width:8px;height:8px;background:var(--honey);transform:rotate(45deg);margin-right:11px;vertical-align:2px}
+.point p,.point ul{margin-bottom:6px;font-size:15px}
+.summary{border:1.5px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:2px;padding:24px 26px;margin:40px 0;background:var(--card)}
+.summary h2{border:none;padding:0;margin:0 0 14px;font-size:20px}
+.summary h2::after{display:none}
+.summary ul{margin:0;padding-left:1.3em}
+.summary li{margin-bottom:9px}
+.sources{margin:44px 0 6px;border-top:1px solid var(--gray-300);padding-top:20px}
+.sources h2{font-size:16px;border:none;padding:0;margin:0 0 12px}
+.sources h2::after{display:none}
+.sources ul{list-style:none;padding:0;margin:0}
+.sources li{font-size:13px;color:var(--gray-700);margin-bottom:10px;line-height:1.7;word-break:break-all}
+.sources a{color:var(--accent-deep)}
+.next-links{display:flex;flex-wrap:wrap;gap:12px;margin:36px 0 10px}
+.next-links.prev-next .btn{flex:1 1 260px;line-height:1.65;white-space:normal;text-align:left}
+@media (max-width:640px){.next-links.prev-next .btn{flex-basis:100%}}
+
+/* ---------- marker / tables / books ---------- */
+.article .marker{background:linear-gradient(transparent 62%, rgba(201,144,46,.38) 62%);padding:0 1px}
+.article table{width:100%;border-collapse:collapse;margin:6px 0 22px;font-size:14.5px;line-height:1.75;background:var(--card)}
+.article th,.article td{border:1px solid var(--gray-300);padding:10px 14px;text-align:left;vertical-align:top;font-weight:400}
+.article thead th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700;font-size:15px}
+.article tbody th{background:var(--gray-100);font-family:"Shippori Mincho",serif;font-weight:700}
+.point table{margin:2px 0 4px}
+.point thead th{background:var(--gray-200)}
+.books{margin:46px 0 8px}
+.books .book-list{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+@media (max-width:640px){.books .book-list{grid-template-columns:1fr}}
+.book-card{border:1.5px solid var(--line);border-radius:4px;background:var(--card);padding:18px;display:flex;gap:16px;height:100%}
+.book-card img{width:96px;height:auto;flex:none;align-self:flex-start;border:1px solid var(--gray-200)}
+.book-card .b-body{min-width:0;flex:1;display:flex;flex-direction:column}
+.book-card h3{font-size:15.5px;font-weight:700;margin:0 0 6px;line-height:1.6}
+.book-card p{font-size:13px;color:var(--gray-700);margin:0 0 5px;line-height:1.7}
+.book-card .b-stance{color:var(--accent-deep);font-weight:700}
+.book-card .b-price{font-size:15.5px;font-weight:700;color:var(--ink);margin:2px 0 12px}
+.book-card .btn{margin-top:auto;align-self:flex-start;min-height:40px;padding:8px 16px;font-size:13.5px}
+.books .aff-note{font-size:12px;color:var(--gray-500);margin:14px 0 0;text-align:right}
+
+/* ---------- products ---------- */
+.pr-note-top{font-size:12px;color:var(--gray-500);margin:0 0 18px}
+.prod-intro{font-size:15.5px;color:var(--gray-700);max-width:38em;margin:0 0 8px}
+.prod-cat{position:relative;font-size:21px;font-weight:800;line-height:1.6;margin:44px 0 20px;padding:0 0 10px 2px;border-bottom:4px double var(--line)}
+.prod-cat::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.prod-cat .cat-en{margin-left:12px;font-family:var(--latin);font-size:13.5px;font-weight:600;letter-spacing:.24em;font-variant-caps:all-small-caps;color:var(--wood)}
+.prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:640px){.prod-grid{grid-template-columns:1fr}}
+.prod-card{border:1.5px solid var(--line);border-radius:4px;background:var(--card);overflow:hidden;display:flex;flex-direction:column;height:100%}
+.prod-card .p-thumb{display:block;border-bottom:1px solid var(--gray-200);overflow:hidden;background:#fff}
+.prod-card .p-thumb img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.prod-card .p-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.prod-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--accent-deep);border:1px solid var(--accent-deep);border-radius:2px;padding:1px 8px;margin-bottom:10px;align-self:flex-start}
+.prod-card h3{font-size:16.5px;font-weight:700;line-height:1.65;margin:0 0 10px}
+.prod-price{font-size:21px;font-weight:700;color:var(--ink);margin:0;line-height:1.5}
+.prod-price .from{font-size:14px;font-weight:500;color:var(--gray-700)}
+.prod-price-note{font-size:11.5px;color:var(--gray-500);margin:2px 0 10px;line-height:1.6}
+.prod-meta{font-size:13.5px;color:var(--gray-700);margin:0 0 5px;line-height:1.7}
+.prod-meta .stars{color:var(--honey);letter-spacing:.08em}
+.prod-card .btn{margin-top:auto;align-self:flex-start}
+.prod-card .btn-wrap{display:block;margin-top:auto;padding-top:14px}
+.pr-note-full{font-size:12.5px;color:var(--gray-500);border-top:1px solid var(--gray-300);margin:48px 0 0;padding-top:18px;line-height:1.8}
+
+/* ---------- plain pages ---------- */
+.plain{padding:44px 0 10px}
+.plain h1{font-size:clamp(25px,5vw,32px);font-weight:800;margin:0 0 8px;line-height:1.5}
+.plain h2{position:relative;font-size:19px;font-weight:800;margin:36px 0 12px;padding:0 0 9px 2px;border-bottom:4px double var(--line)}
+.plain h2::after{content:"";position:absolute;left:50%;bottom:-5px;width:7px;height:7px;background:var(--honey);border:1px solid var(--paper);transform:translateX(-50%) rotate(45deg)}
+.plain p{margin:0 0 16px}
+.plain ul{margin:0 0 16px;padding-left:1.4em}
+.plain li{margin-bottom:7px}
+
+/* ---------- footer ---------- */
+footer{margin-top:72px;border-top:2px solid var(--line);padding:34px 0 44px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:20px}
+.foot-nav a{text-decoration:none;font-size:13.5px;padding:8px 2px;min-height:36px;display:inline-flex;align-items:center}
+.foot-nav a:hover{color:var(--accent-deep)}
+.copy{font-family:var(--latin),"Noto Sans JP",sans-serif;font-size:13.5px;letter-spacing:.05em;color:var(--gray-500)}
+.foot-ornament{margin:0 auto 22px}
+</style>
+
+
+<link rel="canonical" href="https://organic.aikotoba.jp/mirin/" />
+<meta property="og:title" content="本みりんと、みりん風調味料はどう違う？｜無添加とオーガニックの読み方ガイド" />
+<meta property="og:description" content="本みりん・発酵調味料（みりんタイプ）・みりん風調味料の3種類の違いを、アルコール分・食塩・原材料と酒税法上の扱いから確かめる記事です。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://organic.aikotoba.jp/mirin/" />
+<style>.mnav-top{display:none}@media(max-width:640px){.mnav-top{display:flex;flex-direction:column;align-items:center;justify-content:center;position:fixed;right:14px;bottom:18px;z-index:70;width:56px;height:56px;border-radius:50%;border:2px solid #fff;background:#5C6B36;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.3);cursor:pointer;font-family:inherit;opacity:0;pointer-events:none;transition:opacity .3s ease}.mnav-top.show{opacity:1;pointer-events:auto}.mnav-top svg{width:20px;height:20px}.mnav-top span{font-size:10px;font-weight:700;line-height:1}}</style></head>
+<body>
+<header class="site-head">
+  <div class="site-head-in">
+    <a class="brand" href="/" data-nav="top">無添加とオーガニックの読み方ガイド<small>MUTENKA AND ORGANIC LABEL GUIDE</small></a>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="メインナビゲーション">
+      <a href="/" data-nav="top">トップ</a>
+      <a href="/articles/" data-nav="articles">記事一覧</a>
+      <a href="/products/" data-nav="products">商品ページ</a>
+      <a href="/cosme-products/" data-nav="cosme-products">コスメ商品</a>
+      <a href="/faq/" data-nav="faq">よくある質問</a>
+      <a href="/search/" data-nav="search">サイト内検索</a>
+      <a href="/about/" data-nav="about">このサイトについて</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section data-page="mirin" class="active">
+  <div class="wrap">
+    <article class="article">
+      <p class="crumb"><a href="/" data-nav="top">トップ</a> ＞ 本みりんと、みりん風調味料はどう違う？</p>
+      <span class="tag">原材料表示</span>
+      <h1>本みりんと、みりん風調味料はどう違う？</h1>
+      <p class="date">公開日：2026年12月19日 ／ 資料確認：2026年12月時点</p>
+
+      <figure class="fig">
+        <img src="/assets/img-3c0b4e5cb5da.webp" alt="ヨーロッパの古い台所の木の棚とテーブルに並ぶ、無地ラベルのガラス瓶と米や穀物の木の器" width="2048" height="1152" />
+      </figure>
+
+      <div class="point">
+        <p class="pt">分かったこと（要点）</p>
+        <ul>
+          <li>「みりん」と呼ばれるものは、本みりん／発酵調味料（みりんタイプ）／みりん風調味料の3種類に分かれます。</li>
+          <li>本みりんはアルコール分約14％で酒税法上の酒類、みりん風調味料はアルコール分1％未満で酒類には入りません。</li>
+          <li>発酵調味料（みりんタイプ）はアルコール約10％を含み、食塩を加えて飲めないようにしてあるため、酒類には入りません。</li>
+          <li>見分け方は、裏ラベルの「品目／名称」と原材料名、そしてアルコール分・食塩相当量の表示です。</li>
+          <li>価格の違いの大きな理由の一つは、酒税がかかるかどうかです。</li>
+        </ul>
+      </div>
+
+      <h2>どっちだろう？</h2>
+      <p class="dropcap">スーパーの調味料の棚で、「本みりん」と「みりん風調味料」が並んでいるのを見かけます。見た目はよく似ていて、価格は少し違います。何がどう違うのか、<span class="marker">国税庁などの資料で確かめてみます</span>。</p>
+
+      <h2>3種類の違いを表で見る</h2>
+      <p>「みりん」と呼ばれるものは、大きく3種類に分かれます。アルコール分と食塩の有無、そして酒税法上の扱いが、それぞれの分かれ目です。</p>
+      <div style="overflow-x:auto;">
+      <table style="min-width:560px;">
+        <thead><tr><th scope="col"></th><th scope="col">本みりん</th><th scope="col">発酵調味料（みりんタイプ）</th><th scope="col">みりん風調味料</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">アルコール分</th><td>約14％</td><td>約10％</td><td>1％未満</td></tr>
+          <tr><th scope="row">食塩</th><td>食塩なし</td><td>約1.5％</td><td>0〜0.2％未満</td></tr>
+          <tr><th scope="row">主な原材料</th><td>もち米・米こうじ・焼酎または醸造アルコール</td><td>糖類・米・米こうじ・アルコール・食塩</td><td>糖類（水あめ等）・米・米こうじ・酸味料・調味料</td></tr>
+          <tr><th scope="row">製法</th><td>糖化・熟成</td><td>発酵＋糖化・熟成の後に、食塩で不可飲処置</td><td>ブレンド（調合）</td></tr>
+          <tr><th scope="row">酒税法上の扱い</th><td>酒類</td><td>酒類ではない</td><td>酒類ではない</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>数値は、全国味淋協会「本みりんの知識」と国税庁の資料に基づく一般的な目安です。製品ごとに違いますので、実際の数値はそれぞれのラベルでご確認ください。</p>
+      <ul>
+        <li>本みりんはアルコール分約14％で、酒税法上の酒類に当たります。酒税がかかる分、価格にもその分が反映されます。</li>
+        <li>発酵調味料（みりんタイプ）はアルコール約10％を含みますが、食塩を加えて飲めないようにしてあるため、酒類には入りません。</li>
+        <li>みりん風調味料はアルコール分1％未満で、こちらも酒類には入りません。</li>
+      </ul>
+
+      <h2>本みりんの造り方</h2>
+      <ul>
+        <li>蒸したもち米と米こうじに、焼酎（またはアルコール）を加えて仕込み、20〜30℃で30〜60日ほど糖化・熟成させてから圧搾します。</li>
+        <li>酵母によるアルコール発酵の工程はなく、アルコールは原料の焼酎に由来します。</li>
+        <li>こうじの酵素が、もち米のでんぷんを糖に、たんぱく質をアミノ酸に変えていきます。できあがりの糖分は45％前後です。</li>
+        <li>酒税法では、みりんは「米、米こうじにしょうちゅう又はアルコール等を加えてこしたもの」とされ、アルコール分15度未満・エキス分40度以上といった条件が定められています。</li>
+      </ul>
+
+      <h2>ラベルの読み方</h2>
+      <ul>
+        <li>本みりんは酒類なので、ラベルには「品目：みりん（本みりん）」とアルコール分の表示があります。</li>
+        <li>みりん風調味料と発酵調味料は食品なので、「名称：みりん風調味料」「名称：発酵調味料」と書かれます。</li>
+        <li>原材料名の先頭が「もち米」で、米こうじ・焼酎（醸造アルコール）と続くのが、本みりんの典型的な並びです。</li>
+        <li>糖類が先頭に来る場合は、みりん風調味料やみりんタイプのことが多いようです。</li>
+        <li>発酵調味料は原材料に「食塩」があり、栄養成分表示の食塩相当量で塩分を確認できます。</li>
+      </ul>
+      <p>表示例は読み方のイメージです。特定の商品の表示ではありません。</p>
+
+      <h2>料理での働きと使い分け</h2>
+      <ul>
+        <li>本みりんは糖分とアルコールの両方を持ち、甘味・コク・照り、臭みを和らげる働き、味の浸透、煮崩れを抑える働きが知られています（日本調理科学会誌、2009年）。</li>
+        <li>みりん風調味料はアルコールが1％未満のため、アルコールによる調理効果は期待できないと、全国味淋協会が説明しています。その一方で、加熱しない料理や、アルコールを避けたい場面では選びやすい面があります。</li>
+        <li>発酵調味料（みりんタイプ）は本みりんに近い働きが期待できる一方、食塩を含むため、醤油や塩の量で調整すると味が整います。</li>
+        <li>どれが優れているという話ではなく、料理と場面に合わせて選ぶ材料として整理できます。</li>
+      </ul>
+
+      <div class="summary">
+        <h2>分かったこと</h2>
+        <ul>
+          <li>「みりん」と呼ばれるものは、本みりん／発酵調味料（みりんタイプ）／みりん風調味料の3種類に分かれます。</li>
+          <li>本みりんはアルコール分約14％で酒税法上の酒類です。みりん風調味料は1％未満、発酵調味料（みりんタイプ）は約10％を含みながら食塩で不可飲処置がしてあり、どちらも酒類には入りません。</li>
+          <li>本みりんは、蒸したもち米・米こうじ・焼酎（またはアルコール）を20〜30℃で30〜60日ほど糖化・熟成して圧搾する造り方で、糖分は45％前後です。</li>
+          <li>見分け方は、裏ラベルの「品目／名称」と原材料名、アルコール分・食塩相当量の表示です。原材料の先頭が「もち米」の並びが本みりんの典型です。</li>
+          <li>価格の違いの大きな理由の一つは、酒税がかかるかどうかです。料理と場面に合わせて選ぶ材料として、3種類を使い分けられます。</li>
+        </ul>
+      </div>
+
+      <div class="sources">
+        <h2>出典</h2>
+        <ul>
+          <li>国税庁「酒税法における酒類の分類及び定義」<br><a href="https://www.nta.go.jp/about/organization/ntc/sozei/tokubetsu/h22shiryoukan/05.htm" target="_blank" rel="noopener">https://www.nta.go.jp/about/organization/ntc/sozei/tokubetsu/h22shiryoukan/05.htm</a></li>
+          <li>国税庁資料「本みりんの歴史」<br><a href="https://www.nta.go.jp/taxes/sake/koujikin/pdf/0021012-102_05.pdf" target="_blank" rel="noopener">https://www.nta.go.jp/taxes/sake/koujikin/pdf/0021012-102_05.pdf</a></li>
+          <li>東京国税局「その他のお酒に関するもの」（酒類総合研究所資料提供）<br><a href="https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-other.htm" target="_blank" rel="noopener">https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-other.htm</a></li>
+          <li>酒税法施行令（e-Gov法令検索）<br><a href="https://laws.e-gov.go.jp/law/337CO0000000097" target="_blank" rel="noopener">https://laws.e-gov.go.jp/law/337CO0000000097</a></li>
+          <li>津田淑江「みりん」日本調理科学会誌42(1) 44-48（2009）<br><a href="https://www.jstage.jst.go.jp/article/cookeryscience/42/1/42_44/_pdf" target="_blank" rel="noopener">https://www.jstage.jst.go.jp/article/cookeryscience/42/1/42_44/_pdf</a></li>
+          <li>全国味淋協会「本みりんの知識」</li>
+        </ul>
+      </div>
+
+      <div class="fleuron" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+
+      <p>調味料を含め、世間で人気のオーガニック・無添加食品を、レビュー件数や評価などの数字と一緒にまとめた商品ページも用意しています。</p>
+      <p><a class="btn" href="/products/" data-nav="products">商品ページを見る</a></p>
+
+      <div class="books">
+        <h2>もっと詳しく知りたい方へ</h2>
+        <p>みりんと発酵、味わいの仕組みというテーマを、もっと深く知りたい方へ。立場の違う本を並べています。読んだうえで、ご自身で判断してみてください。</p>
+        <div class="book-list">
+          <div class="book-card">
+            <img src="/assets/img-97607c834397.jpg" alt="『発酵文化人類学―微生物から見た社会のカタチ』小倉ヒラクの表紙" width="846" height="1200" loading="lazy" />
+            <div class="b-body">
+              <h3>発酵文化人類学―微生物から見た社会のカタチ</h3>
+              <p>小倉ヒラク／KADOKAWA（角川文庫）</p>
+              <p class="b-stance">立場：発酵・醸造の文化をたどる</p>
+              <p class="b-price">990円（税込）</p>
+              <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16332275%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16332275%2F" target="_blank" rel="noopener sponsored">楽天ブックスで見る</a>
+            </div>
+          </div>
+          <div class="book-card">
+            <img src="/assets/img-cf432189ec3a.jpg" alt="『「おいしさ」の科学―素材の秘密・味わいを生み出す技術』佐藤成美の表紙" width="500" height="785" loading="lazy" />
+            <div class="b-body">
+              <h3>「おいしさ」の科学―素材の秘密・味わいを生み出す技術</h3>
+              <p>佐藤成美／講談社（ブルーバックス）</p>
+              <p class="b-stance">立場：うま味など味覚の仕組みを科学で解説</p>
+              <p class="b-price">1,100円（税込）</p>
+              <a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/59879137.1c0db6dc.16ad2b43.d810f6f4/?pc=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F15365627%2F&amp;m=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F15365627%2F" target="_blank" rel="noopener sponsored">楽天ブックスで見る</a>
+            </div>
+          </div>
+        </div>
+        <p class="aff-note">※書籍のリンクはアフィリエイトリンクを含みます。価格は2026年11月24日に楽天ブックスで確認したものです。</p>
+      </div>
+
+      <div class="point">
+        <p class="pt">あわせて読みたい記事</p>
+        <ul>
+          <li><a href="/chomiryo/" data-nav="chomiryo">無添加の調味料ってどう選ぶ？</a></li>
+          <li><a href="/slash/" data-nav="slash">原材料表示の『／』から後ろを読む</a></li>
+        </ul>
+      </div>
+
+      <nav class="next-links prev-next" aria-label="前後の記事">
+        <a class="btn ghost" href="/chakushokuryo/" data-nav="chakushokuryo">← 前の記事：着色料って何が問題なの？</a>
+        <a class="btn" href="/articles/" data-nav="articles">記事一覧へ →</a>
+      </nav>
+    </article>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap-wide">
+    <nav class="foot-nav" aria-label="フッターナビゲーション">
+      <a href="/" data-nav="top">トップ</a>
+      <a href="/articles/" data-nav="articles">記事一覧</a>
+      <a href="/products/" data-nav="products">商品ページ</a>
+      <a href="/cosme-products/" data-nav="cosme-products">コスメ商品</a>
+      <a href="/faq/" data-nav="faq">よくある質問</a>
+      <a href="/search/" data-nav="search">サイト内検索</a>
+      <a href="/about/" data-nav="about">このサイトについて</a>
+      <a href="/privacy/" data-nav="privacy">プライバシーポリシー</a>
+      <a href="https://forms.gle/xuKgmiyCnwce8Ef48" target="_blank" rel="noopener">お問い合わせ</a>
+    </nav>
+    <div class="ornament foot-ornament" aria-hidden="true"><svg class="fleuron-svg" viewBox="0 0 120 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M2 12h32"/><path d="M86 12h32"/><path d="M36 12c-5-6-12-5-13 0 1 5 8 6 13 0Z"/><path d="M84 12c5-6 12-5 13 0-1 5-8 6-13 0Z"/></g><rect x="55.5" y="7.5" width="9" height="9" transform="rotate(45 60 12)" style="fill:var(--honey)"/></svg></div>
+    <p class="copy">© 2026 無添加とオーガニックの読み方ガイド</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var nav = document.getElementById("mainNav");
+  var burger = document.getElementById("burger");
+  if (nav && burger) {
+    burger.addEventListener("click", function(){
+      var open = nav.classList.toggle("open");
+      burger.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+})();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ef5a0cdb48f14d5990c3ad2b32463903"}'></script>
+<button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>(function(){var t=document.querySelector('.mnav-top');if(!t)return;window.addEventListener('scroll',function(){t.classList.toggle('show',window.scrollY>420);},{passive:true});t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});})();</script></body>
+</html>
